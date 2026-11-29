@@ -65,7 +65,7 @@ init python:
             "name": "Naomi Yamazaki",
             "affection": "GTS",
             "sex": False,
-            "DOB": "1/1/2000",
+            "DOB": "17/08/1997",
             "height": [("GTS_size_2", 9999), ("size_1", 1000)],
             "weight": [("GTS_size_2", 200), ("size_1", 100)],
             "BWH": [("size_1", [999, 50, 50])],
@@ -73,7 +73,7 @@ init python:
             "factorlimit": "GTS_size_3",
             "pimgdates": ["GTS_size_2", "size_1"],
             "desc": [
-                ([], "Graduated from Kyoto Cultural Private School with high marks. Was often praised for never missing an assignment or even a day of class, while also never receiving disciplinary action. Partook in International and Cultural Studies Courses while enrolled with a promising future in business. Prior to enrollment into Seichou, was believed to have been seeking admission into Senzai University of Arts and Science like her parents before her."),
+                ([], "Eldest of two siblings, born and raised in Kamigyo Ward, Kyoto City, Kyoto. Family history of hypertension. Attended high school in Kyoto City. Made frequent use of tutoring services. Clean behavioral record. Involved in art, tea ceremony, and calligraphy clubs; served as president of literature club and treasurer of ikebana club. Frequently volunteered at a local shrine. No record of extracurricular entrance exam prep. Graduated 03/2014."),
                 ([("test", True)], "Hello this is a second line.")]
         },
         "FMG":
