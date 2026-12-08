@@ -3568,10 +3568,11 @@ label MC005_TM:
         MC "Ah..."
         MC "Maybe a bit more signage than just \"side entrance.\""
         Tomoko "Well, it is what it is."
-    scene Recreation
+    scene Recreation Room
     show Tomoko neutral
     with fade
     play music Tomoko
+    $setFlag("VisitedRecreationRoom")
     "As we walked in, I glanced around the room."
     if isEventCleared("FMG011"):
         "It looked much the same as it had the last time I'd been here."

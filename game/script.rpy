@@ -152,6 +152,7 @@ init python:
         'beach': ("town", (500,700)),
         'bakery': ("town", (500,700)),
         'ballroom': ("town", (500,700)),
+        'biologyclassroom': ("school", (750,280)),
         'businterior': ("town", (500,700)),
         'cafeteria': ("school", (750,215)),
         'campuscenter': ("school", (570,390)),
@@ -194,6 +195,7 @@ init python:
         'office': ("school", (590,590)),
         'park': ("town", (500,700)),
         'pool': ("school", (385,400)),
+        'recreationroom': ("school", (570,390)),
         'roof': ("school", (750,375)),
         'schoolfront': ("school", (570,620)),
         'schoolplanter': ("school", (570,150)),
@@ -207,6 +209,7 @@ init python:
         'unknown': ("school", (550, 550)),
         'waterpark': ("town", (500,700)),
         'woods': ("school", (825,65)),
+        'woodsentrance': ("school", (825,65)),
         'workshop': ("school", (975,50))
     }
     debugenabled = True

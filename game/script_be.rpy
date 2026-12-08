@@ -54,7 +54,7 @@ label BE001:
     BE "Yeah I guess that makes sense. Still, it's a lot to take in. I have to say though, part of me is kind of excited. They didn't make it sound like it was a bad thing, just a bit of an inconvenience. Maybe I'll get something cool."
     BE "What do you think my growth factor will be?"
     menu:
-        "I'd say it's kind of obvious, isn't it?":
+        "It's kind of obvious, isn't it?":
             jump BE001_c1
         "It could be anything, really.":
             jump BE001_c2
@@ -358,15 +358,15 @@ label BE003:
     extend " But, I figure once I get warmed up and start running round the field it's going to be just right."
     show BE sad
     menu:
-        "You uh, want some of my drink? Might warm you up.":
+        "Want some of my drink?":
             jump BE003_c1_1
-        "Maybe grab something warm to drink then before you get going.":
+        "You should drink something.":
             jump BE003_c1_2
-        "Are you telling me those sweater puppies of yours don't keep you warm??":
+        "Don't your boobs keep you warm?":
             jump BE003_c1_3
 
 label BE003_c1_1:
-    "You uh, want some of my drink? Might warm you up."
+    MC "You uh, want some of my drink? Might warm you up."
     show BE neutral
     $setAffection("BE", 1)
     BE "Ooh, what did you get?"
@@ -417,7 +417,7 @@ label BE003_c1_1:
     jump BE003_after
 
 label BE003_c1_2:
-    "Maybe grab something warm to drink then before you get going."
+    MC "Maybe grab something warm to drink then before you get going."
     show BE neutral
     play music BE
     BE "Yeah that's probably a good idea. Hm..."
@@ -470,7 +470,7 @@ label BE003_c1_2:
     jump BE003_after
 
 label BE003_c1_3:
-    "Are you telling me those sweater puppies of yours don't keep you warm??"
+    MC "Are you telling me those sweater puppies of yours don't keep you warm??"
     $setAffection("BE", -1)
     play music Tension
     show BE angry
@@ -904,9 +904,9 @@ label BE005:
     BE "Asked what?"
     MC "Well..."
     menu:
-        "When did you start noticing that your boobs started to grow?":
+        "When did you start noticing they started to grow?":
             jump BE005_p1_c1
-        "How do they feel? Your boobs, I mean.":
+        "How do they feel?":
             jump BE005_p1_c2
 
 label BE005_p1_c1:
@@ -1063,9 +1063,9 @@ label BE005_merge:
     show BE happy
     BE "I aim to please. So, tell me, any plans for how you're going to deal with your hair? Going to go ahead and grow it out for a while, to try something new?"
     menu:
-        "Eh, I don't really care, it's just hair.":
+        "Eh, it's just hair.":
             jump BE005_p2_c1
-        "Maybe. You think it'd look good?":
+        "You think it'd look good?":
             jump BE005_p2_c2
 
 label BE005_p2_c1:
@@ -1504,9 +1504,9 @@ label BE008:
     BE "You need a cybernetic eye or some wacky hair color, some crazy speech patterns or a constant whirring sound. Make people know you're half-machine, half-badass, all-woman."
     MC "Hmm."
     menu:
-        "So what you're saying is, you're not a cyborg.":
+        "So you're not a cyborg.":
             jump BE008_c1
-        "Then I guess I need to check you for mechanical parts...":
+        "Check for mechanical parts (Tickle her).":
             jump BE008_c2
         "Error. Does not compute.":
             jump BE008_c3
@@ -1608,7 +1608,7 @@ label BE008_c2:
     jump BE008_after
 
 label BE008_c3:
-    MC "Does not compute."
+    MC "Error. Does not compute."
     show BE neutral
     BE "Oh come on. Who would you rather see in real life: Marumarucha, the awesome green-haired cyborg with visible jetpacks, or Kurasani, the lame detective who's only a cyborg when she peels off her skin?"
     MC "Uh. I'm not sure if I'd want to see either of those in real life. That sounds dangerous either way."
@@ -1634,13 +1634,55 @@ label BE009:
     $setProgress("BE", "BE011")
     $setBEOutfit(OutfitEnum.ATHLETIC)
     scene Track with fade
-    play music DayByDay
-    "Honoka's soccer club had a match that afternoon. I decided to come out and watch her for a while."
-    "The bleachers weren't filled up that much, but I supposed it was so early in the school year that there wasn't much interest in the game yet. Most of them were rookies, most likely, or at least shaking off the dust."
+    play music ClearSkies
+    "Honoka's soccer club had their first match that afternoon, so I decided to come out and cheer her on for a while."
+    "I got there a little late, seeing as the match had already started. Luckily, the bleachers weren't filled up that much so I could find a good seat." 
+    "I supposed that was because it was so early in the school year that there wasn't much interest in the game yet. Most of them were rookies, most likely, but it was clear that some were soccer scholarship material."
+    MC "Hmmm. Where is she?"
+    "My eyes scanned the field like a hawk as I tried to make out her figure from the crowd. There were some very distinctively shaped girls out there but... there were two very noticeable ones for Honoka that can't be missed."
     show BE neutral at center behind AthleticSoccerBE1
     with dissolve
-    "It had been years since I got to see Honoka kick a ball around. She was still just as quick on her feet as I remembered, maybe even more, years of playing since we were separated as kids evident in her skills."
-    "She worked the backfield a lot, keeping the ball away from her goalie and sending it back towards the opposing team's half of the field. Both teams were rusty, but Honoka kept the field covered long enough to keep the score at 2-2."
+    MCT "...There she is."
+    "I finally caught a glimpse of her as she talked to her teammates."
+    MCT "She's come a long way since we were last together, but Kagoshima hasn't changed her all too much. Now that I think about it, I can't help but feel like, even just watching her, we're making up for lost time."
+    if getHighestAffection() == "BE":
+        "A she jogged, I watched her every move. Not just in the obvious way, but just... her."
+        "The way her hair flowed with the wind, the subtle movements of her breath, the way she gently moved her hair out of her face with a single movement of her hand..."
+        MC "... God I've missed her..."
+    "It had been years since I got to see Honoka kick a ball around. She was still just as quick on her feet as I remembered, maybe even more, years of playing since we were separated as kids was evident in her skills."
+    "As I watched her play, I saw every movement she made and analyzed them with care. It's not like I was a stranger to soccer myself."
+    "Every movement of her feet, every twist of her waist, every bounce of her chest..."
+    "How rhythmically her breasts bounced up and down whenever she jogged, bouncing with every jump as she hopped in place— each one nearly the size of a cantaloupe."
+    MC "... Hm..."
+    play music Motivation
+    "Re-focusing my attention on her skills, I watched her positioning more closely."
+    hide BE
+    hide AthleticSoccerBE1 
+    with easeoutright
+    Announcer "OOOH! LOOK AT THAT TACKLE! CLEAN AS THE HALLWAYS AFTER DETENTION! {w} COUNCIL PREZ IS IMPRESSED, GIRLS."
+    Announcer "Inoue wins the ball and she's off. Head up, options everywhere!"
+    "Being a hell of a defensive midfielder, she worked the backfield a lot, keeping the ball away from her goalie and sending it back towards the opposing team's half of the field."
+    if getHighestAffection() == ("BE"):
+        Announcer "Perfect pass from Inoue! Clean and sharp."
+    else:
+        Announcer "Solid pass from Inoue!"
+    Announcer "And Sakuma's got it now! Look at her. Dancing past one, two, three opponents. It's like they're all standing still!"
+    Announcer "Pass from Sakuma straight to Akibara."
+    Announcer "Akibara sets herself... and RIFLES IT!"
+    Announcer "GOOOAAAL!!!"
+    Announcer "FROM 2-1 DOWN TO 2-2 IN A FLASH! EQUALIZER!" 
+    Announcer "They're officially back in the business!"
+    Announcer "LET'S GO!"
+    MC "Man this announcer is wild..."
+    if getFlag("Meet_Genji"):
+        MCT "...I feel like I've heard him before."
+    "I continued to take in the game as I watched Honoka intently."
+    Announcer "Long ball over the top! She's chasing it down with everything she's got!"
+    "Honoka gave it her all, making sure her entire body was put into every movement."
+    BE "Huff... huff..."
+    "And unfortunately for her, that meant..."
+    play sound Boing
+    "Her upper half as well."
     MC "Boy, she's really holding her own out there. Maybe I should give her a cheer."
     menu:
         "Ho-no-ka! Ho-no-ka! Kick-ing, scor-ing, rah rah rah!":
@@ -1651,67 +1693,137 @@ label BE009:
             jump BE009_c3
 
 label BE009_c1:
+    $setFlag("BE009_RegularChant")
     MC "Ho-no-ka! Ho-no-ka! Kick-ing, scor-ing, rah rah rah!"
-    show BE happy
+    show BE happy at center behind AthleticSoccerBE1
     "Several players looked over to the sideline to see who was cheering, Honoka chief among them. She looked down at the ground, but even from this distance you could see an impish grin on her face."
-    "It wasn't long after I made a fool of myself that Honoka managed to snatch the ball away from the opposition in the last minutes of play and kick it into the goal."
-    "She ended up falling over from the huge force she put onto getting the ball from midfield all the way past the goalie, but it did the trick."
-    "After the game was won, Honoka jogged off the field, coming up to where I was sitting on the sidelines. Her gym clothes were ringed with sweat, the bottom curves of her breasts forming a crooked sweat-stain smile across her front."
-    show AthleticSoccerBE1
-    show BE happy
+    Announcer "Ladies and gents we are at the last minutes of the match, and it is ELECTRIFIED! I see someone out in the crowd has a favorite player, and that is a HELL of a commitment, I tell you what!"
+    "It wasn't long after I made a fool of myself that Honoka managed to snatch the ball away from the opposition in the last minutes of play."
+    hide BE
+    hide AthleticSoccerBE1 
+    with easeoutright
+    Announcer "We have the ball and- INOUE! INOUE! BAH GAHD SHE HAS IT!"
+    "She ended up falling over from the huge force she put onto getting the ball all the way past the goalie, but it did the trick."
+    Announcer "GOOOOOOOOOOOAAAAAAAAAAAL! GOOOOOAL! WE HAVE IT! 3-2!"
+    "It wasn't enough for the other team to score again. Meaning that for all intents and purposes..."
+    show Naoki neutral with dissolve
+    play sound Whistle
+    Coach "{i}FWEEEEET{/i}"
+    pause 1
+    hide Naoki with dissolve
+    "Honoka had just won the game."
+    MC "Heck yeah! Go Honoka!"
+    "After the timer for the game went off, both teams celebrated for a while, hoots and hollers all around."
+    "Honoka jogged off the field, coming up to where I was sitting on the sidelines. Her gym clothes were ringed with sweat, the bottom curves of her breasts forming a crooked sweat-stain smile across her front."
+    play music BE
+    show BE happy at center behind AthleticSoccerBE1, SweatBEOverlay
+    with dissolve
     BE "Hey Kei-chan! Nice to see you out here!"
+    "Honoka walked over and grabbed a towel from the bleachers, quickly wiping down her face, arms, and legs as she panted."
+    hide SweatBEOverlay with dissolve
     MC "Well I had to at least come see your first match, right?"
     BE "Yeah, that's really nice. I liked your little chant, too."
-    $setAffection("BE", 1)
+    $setAffection("BE", 2)
     MC "Sorry it wasn't that good. Next time I'll work on it beforehand."
     show BE neutral
     BE "You better! No slacker cheerleaders in {i}my{/i} section."
-    show BE happy
+    show BE smug
     BE "Just kidding! It was sweet of you to cheer me on."
     MC "I'm glad to hear it. So you're saying you made that last goal because of my encouragement?"
+    show BE happy
     BE "Hehe, well I wouldn't go {i}that{/i} far. But it definitely helped."
     MC "Awesome. So you're liking the soccer club, then?"
     show BE neutral
     BE "Yeah. It's pretty fun. The coach is nice and the other players are neat to hang out with. Still, almost feels like..."
+    MC "Like what? You just scored the winning goal!"
+    BE "I KNOW! And that was sick as hell! ... Just..." 
     show BE sad
-    BE "I dunno."
+    BE "I dunno... I guess something just feels... off? Like something isn't really clicking the way I was hoping. I've always loved doing soccer, but... I dunno."
     show BE neutral
-    BE "Almost like \"I've done soccer already. Should I try something new?\"."
+    BE "..."
+    BE "Maybe it's because, like, I've done soccer already. \"Been there, done that.\" You know what I mean? {w}Maybe I should try something new?"
     MC "Huh. Well, it's still early in the year. I guess you could change if you wanted."
     show BE happy
     BE "Yeah, that's the spirit! Thanks Kei-chan!"
+    MC "Juuust don't make too much of a habit out of it, okay?"
+    BE "Psssh, c'mooon I'm not that flippant. I'll for sure find my groove!"
+    BE "Besides, I got you in my corner, don't I?"
+    MC "... Heh, yeah. You do."
+    "I looked over to the other girls, who all cheered and did a big group high five as they chaotically collided together."
+    MC "Hey, go join up with them. What good is a galaxy without its stars?"
+    show BE sad
+    BE "..."
+    show BE happy
+    BE "Heh, you're right! We can hang out more later."
+    BE "Sooo... later!"
     hide AthleticSoccerBE1
     hide BE
     with dissolve
-    "After saying goodbye to Honoka, I stretched my legs out a bit; still sitting on the bleachers. It was so nice seeing her have fun and getting excited about something. A huge dose of normalcy in this weird school was definitely needed. "
+    "After saying goodbye to Honoka, I stretched my legs out a bit; still sitting on the bleachers. It was so nice seeing her have fun and getting excited about something. A huge dose of normalcy in this weird school was definitely needed."
+    MCT "Yeah... seems like she appreciates I am in her corner rooting for her. {w}I'll be watching her grow every step of the way."
+    MCT "... M-Maybe not my best wording."
     "I sat there for a few more moments before getting on my way, smiling as I walked back to my room."
     jump daymenu
 
 label BE009_c2:
+    $setFlag("BE009_BoobChant")
     MC "Dribbling balls, jiggling chest, Ho-no-ka is the best!"
-    "I wasn't a poet by any means, but it was the best I could come up with on short notice. I couldn't even tell if Honoka was able to hear me, I assumed there was a lot of chatter between the soccer players that would drown out whatever I said."
-    "Then again, maybe she was able to hear me. It wasn't long after I made a fool of myself that Honoka managed to snatch the ball away from the opposition in the last minutes of play and kick it into the goal."
-    "She ended up falling over from the huge force she put onto getting the ball from midfield all the way past the goalie, but it did the trick."
-    "The whole crowd cheered after that, including me. She definitely heard that. Honoka ended up scoring the goal with only a few more minutes on the timer."
-    "It wasn't enough for the other team to score again. Meaning that for all intents and purposes, Honoka had just won the game."
+    show BE neutral at center behind AthleticSoccerBE1
+    "I wasn't a poet by any means, but it was the best I could come up with on short notice." 
+    "I couldn't even tell if Honoka was able to hear me, I assumed there was a lot of chatter between the soccer players that would drown out whatever I said."
+    Announcer "Ladies and gents we are at the last minutes of the match, and it is ELECTRIFIED! I see someone out in the crowd has a favorite player, and they're cheering with... uh, some very creative enthusiasm, I tell you what!"
+    "It wasn't long after I made a fool of myself that Honoka managed to snatch the ball away from the opposition in the last minutes of play."
+    hide BE
+    hide AthleticSoccerBE1 
+    with easeoutright
+    Announcer "We have the ball and- INOUE! INOUE! BAH GAHD SHE HAS IT!"
+    "She ended up falling over from the huge force she put onto getting the ball all the way past the goalie, but it did the trick."
+    Announcer "GOOOOOOOOOOOAAAAAAAAAAAL! GOOOOOAL! WE HAVE IT! 3-2!"
+    "It wasn't enough for the other team to score again. Meaning that for all intents and purposes..."
+    show Naoki neutral with dissolve
+    play sound Whistle
+    Coach "{i}FWEEEEET{/i}"
+    pause 1
+    hide Naoki with dissolve
+    "Honoka had just won the game."
     MC "Heck yeah! Go Honoka!"
-    "After the timer for the game went off, both teams celebrated for a while, hoots and hollers all around. It wasn't until a lot of people had left that Honoka came over to the stands."
+    "After the timer for the game went off, both teams celebrated for a while, hoots and hollers all around."
+    "Honoka jogged off the field, coming up to where I was sitting on the sidelines. Her gym clothes were ringed with sweat, the bottom curves of her breasts forming a crooked sweat-stain smile across her front."
     show AthleticSoccerBE1
-    show BE happy at center behind AthleticSoccerBE1
+    show BE happy at center behind AthleticSoccerBE1, SweatBEOverlay
     with dissolve
     play music BE
     BE "Hey there Kei-chan!"
     MC "Hey, Honoka."
-    show BE neutral
-    BE "Heh, thanks for the cheer back there, goofball."
-    $setAffection("BE", 1)
-    MC "Oh! You're welcome. Glad you liked it. I didn't have much time to come up with something."
     show BE happy
+    BE "Heh, thanks for the cheer back there, goofball."
+    "Honoka walked over and grabbed a towel from the bleachers, quickly wiping down her face, arms, and legs as she panted."
+    hide SweatBEOverlay with dissolve
+    $setAffection("BE", 2)
+    MC "Oh! You're welcome. Glad you liked it. I didn't have much time to come up with something."
+    show BE wink
     BE "Really? I couldn't tell. Though maybe the fact you immediately went to \"booooobs\" was a clue."
-    MC "Come on, when we played it was either just \"get the ball in the goal\" or \"hit each other with the ball\". I don't know enough about the sport to make insightful comments!"
+    MC "Come on, when we played it was either just \"get the ball in the goal\" or \"hit each other with the ball\". Unlike the announcer, I don't know enough about the sport to make insightful comments!"
+    BE "Hehehe!~"
+    MC "As long as you're having fun, though, right?"
+    show BE neutral
+    BE "Hell yeah!"
+    BE "..."
+    show BE sad
+    BE "I uh... think?"
+    MC "Huh? Something got ya?"
+    BE "Hmm... I dunno how to put it..."
+    show BE neutral
+    BE "Maybe I'm thinking about trying something new, y'know?"
+    MC "Oh. I mean, sure, but you're a hell of a talent."
+    BE "Well, I mean, yeah! I scored the winning goal! It was a hell of a rush! Just..."
+    MC "Bah, you're probably just feeling some post game jitters."
+    show BE sad
+    BE "Hmm..."
     show BE neutral
     BE "Yeah I guess that's fair. Though that does remind me of something."
     MC "What's that?"
+    show dummy with vpunch
     "Honoka took that opportunity to kick the soccer ball right at my head, knocking me back a bit."
     MC "Oof!"
     show BE happy
@@ -1724,23 +1836,99 @@ label BE009_c2:
     "It may have been a while, but I still got on my feet and began chasing after Honoka, dribbling the ball between my feet. Soccer tag was a simple game, as we were young when we made it up. Hit the other person with the ball, and that was about it."
     "Even after playing a full game, it was nice to know that Honoka still had the energy to screw around with me."
     "I wasn't at all surprised when I ended up being the one that needed to sit down and take a break first, but just for a while. It had been a while since we were able to have this much fun with each other."
-    "Plus, all the running around felt good. It was always nice to get some air back into the lungs."
+    if checkSkill("Athletics", ">=", 4):
+        "Plus, all the running around felt good. It was always nice to get some air back into the lungs."
+    else:
+        "That said, all of this running around was making my lungs feel like lead."
     $setSkill("Athletics", 1)
     jump daymenu
 
 label BE009_c3:
+    $setFlag("BE009_NoChant")
     "I didn't want to interrupt the game with a silly chant, especially when the stakes were so low, so I just stayed quiet and watched Honoka play."
-    "She really was good. It wasn't long after I arrived that Honoka managed to snatch the ball away from the opposition in the last minutes of play and kick it into the goal."
-    "She ended up falling over from the huge force she put onto getting the ball from midfield all the way past the goalie, but it did the trick."
-    "After the game was won, Honoka jogged off the field, coming up to where I was sitting on the sidelines. Her gym clothes were ringed with sweat, the bottom curves of her breasts forming a crooked sweat-stain smile across her front."
+    "She really was good. It wasn't long after I arrived that Honoka managed to snatch the ball away from the opposition in the last minutes of play."
+    hide BE
+    hide AthleticSoccerBE1 
+    with easeoutright
+    Announcer "We have the ball and- INOUE! INOUE! BAH GAHD SHE HAS IT!"
+    "Yet just as she went to kick the ball along."
+    BE "Ngh!"
+    "She missed it."
+    BE "Mmmgh!"
+    "But just as she started to stumble..."
+    BE "HaaaaAAAAAH!"
+    "Her foot connected."
+    "She ended up falling over from the huge force she put onto getting the ball all the way past the goalie, but it did the trick."
+    Announcer "GOOOOOOOOOOOAAAAAAAAAAAL! GOOOOOAL! WE HAVE IT! 3-2!"
+    "It wasn't enough for the other team to score again. Meaning that for all intents and purposes..."
+    show Naoki neutral with dissolve
+    play sound Whistle
+    Coach "{i}FWEEEEET{/i}"
+    pause 1
+    hide Naoki with dissolve
+    "Honoka had just won the game."
+    MC "Heck yeah! Go Honoka!"
+    "After the timer for the game went off, both teams celebrated for a while, hoots and hollers all around."
+    "Honoka jogged off the field, coming up to where I was sitting on the sidelines. Her gym clothes were ringed with sweat, the bottom curves of her breasts forming a crooked sweat-stain smile across her front."
     show AthleticSoccerBE1
-    show BE neutral at center behind AthleticSoccerBE1
+    show BE neutral at center behind AthleticSoccerBE1, SweatBEOverlay
     with dissolve
     play music BE
+    show BE confused
     BE "Oh hey Kei-chan, I didn't know you were watching! How long have you been here?"
+    "Honoka walked over and grabbed a towel from the bleachers, quickly wiping down her face, arms, and legs as she panted."
+    hide SweatBEOverlay with dissolve
     MC "Long enough to see you're pretty good still."
+    BE "You dingus! I wanted to see you cheer for me!"
+    show BE angry
+    BE "Or at least let me know you're there..."
     show BE happy
-    BE "Heh, thanks. Let me know next time so I can show off for you."
+    MC "Y-Yeah, I should have shown a bit more initiative..."
+    MC "But still, you were great."
+    show BE wink
+    BE "Heh, thanks."
+    MC "So uhm, you're liking the soccer club, then?"
+    show BE neutral
+    BE "Yeah. It's pretty fun. The coach is nice and the other players are neat to hang out with. Still, almost feels like..."
+    MC "Like what? You just scored the winning goal!"
+    BE "I KNOW! And that was sick as hell! ... Just..." 
+    show BE sad
+    BE "I dunno... I guess something just feels... off? Like something isn't really clicking the way I was hoping. I've always loved doing soccer, but... I dunno."
+    show BE neutral
+    BE "..."
+    BE "... Hmmm..."
+    MC "Hm? What's up?"
+    "Teammate" "Honokaaa! C'mon! Let's celebrate!"
+    BE "Um..."
+    MC "Wha- Go! Go, be with your team!"
+    BE "..."
+    BE "Hehe, no duh I will! Let me know when you come next time so I can show off for you!"
+    MC "Heh."
+    BE "..."
+    show BE doubt
+    MC "... *Khm*..."
+    BE "D-"
+    MC "Did y-"
+    show BE surprised
+    BE "Oh-!"
+    MC "No did y-"
+    show BE happy
+    BE "Ahaha!~"
+    MC "Heheh. Uh..."
+    BE "What were you saying?"
+    MC "... Um..."
+    "Teammate" "Inoue-saaaan! Come on!"
+    BE "Oh! Sorry that was-"
+    MC "Akibara, right?"
+    BE "Y-Yeah."
+    MC "She's coming right over!"
+    BE "Wha- you stinker!"
+    MC "Eheh~"
+    BE "... Like I said. I'd love to show off for you some time."
+    show BE embarrassed
+    "Honoka gave me a wide smile as she took a step back."
+    $setAffection("BE", 1)
+    BE "Thanks for coming over."
     hide AthleticSoccerBE1
     hide BE
     with dissolve
@@ -1750,17 +1938,17 @@ label BE009_c3:
 label BE010:
     $setSize(2)
     $setTimeFlag("aftersize2")
+    play music DormLife
     scene Dorm Interior with fade
     "Once again, I found myself hanging out in my room after doing my homework for the day. I had been in desperate need of some video game time, so I wasn't doing much except resting on my bed, playing a handheld system."
-    "KNOCK! KNOCK!"
+    play sound Knock
     "The door to the room knocked and I went to open it, still focused on the game. Pausing during boss battles always threw off my rhythm."
     MC "Hello?"
     "I opened the door, still looking at my system the entire time. I was forced to listen to the sound of my character taking a critical hit as two large, white-clad breasts dropped into my field of view and pressed down on the screen."
     "I knew who it was without even looking up. I was grateful for the view, less grateful that I had to pause my game, but even more grateful that Honoka's boobs weren't so big and heavy that they broke my handheld."
     show BE neutral at center with dissolve
-    play music Schoolday
     MC "Hi Honoka."
-    show BE surprised # BE smug
+    show BE guilty
     BE "Oh, you recognize me?"
     "I looked up at her in confusion. She sounded oddly serious."
     "Stepping away, I took a better look at her face, somewhat worried that she'd cut her hair or something had happened to her face. Just something that would make me have trouble recognizing her. Nothing seemed out of the ordinary, though."
@@ -1769,9 +1957,10 @@ label BE010:
     BE "Because I'm bigger?"
     MC "Bigger?"
     "I held my hand to the top of my head, and then moved it flat towards Honoka. Seemed to be the same height difference as before..."
-    show BE disoriented
+    show BE happy
     BE "Kei-chan, you dork. Not \"taller\". I mean, {i}\"bigger\"{/i}."
     "Her gaze made it obvious what she was referring to, but clearly Honoka wasn't sure that I got the hint."
+    show BE excited
     "To ensure I knew exactly what she was talking about, she reached down and grabbed her chest, lifting up a breast in each hand, as if she were presenting them to me."
     MC "Oh! Duh, right. That makes sense."
     "It did, but it was strange that she was so surprised about it."
@@ -1781,10 +1970,10 @@ label BE010:
     MC "Wait, really?"
     "I looked at her chest again. It looked bigger than before, maybe? It was kind of hard to tell. All the past weeks being constantly surrounded by bigger-than-average everything made it a bit difficult to judge growth, oddly enough."
     MC "Huh. Yeah, I guess so."
-    show BE sad
+    show BE doubt
     BE "You don't believe me?"
     MC "No no, I believe you. It's just hard for me to see. I've seen you so often, you know? It just kind of snuck up on me, I guess."
-    show BE neutral
+    show BE confused
     BE "Hm."
     show BE angry
     BE "Well that's no good."
@@ -1794,7 +1983,9 @@ label BE010:
     show BE neutral
     BE "You want to apologize to me?"
     MC "Yeah?"
+    show BE guilty
     BE "Alright then."
+    show BE smug
     "Honoka stepped forward and gained a devious smirk on her face."
     show cg BE010_pov1 with dissolve:
         subpixel True
@@ -1815,17 +2006,18 @@ label BE010:
     "It was more like a judo instructor demanding you try and grab their arm so they could perform a flip and toss you onto your back."
     "It just felt like a trap. But, my hand still twitched a bit, trying to fight the impulse in my head. There was nothing that sounded bad about getting a handful of Honoka's chest, it might be worth any potential repercussions..."
     menu:
-        "No thanks.":
+        "Refuse.":
             jump BE010_c1
-        "Well, if you insist.":
+        "Touch her boobs.":
             jump BE010_c2
         "Say nothing.":
             jump BE010_c3
 
 label BE010_c1:
+    $setFlag("BE010_refuse")
     MC "No thanks."
     hide cg
-    show BE sad at center
+    show BE worried at center
     BE "Aw, really. Why not?"
     MC "I just... don't think it's appropriate, Honoka. We're friends."
     show BE neutral
@@ -1845,6 +2037,8 @@ label BE010_c1:
     BE "Hmmmm."
     show BE happy
     BE "Yeah that sounds good. But you missed a golden opportunity Kei-chan. Heaven forbid, what if that's it and my growth stops there? You'll have missed your chance, the magic will be gone."
+    if getFlag("BE008_touch"):
+        BE "Also, look at youuu, staying the chivalrous gentleman! Gotta say, I'm impressed you kept your fingers steady for me!~"
     MC "Well, er, if the offer was still on the table, couldn't I take it up at some point in the future?"
     show BE neutral
     BE "Sure, but then, they won't be, you know, freshly-grown. They'll be like, overripe. This would have been grabbing a melon right at its peak of freshness, when the rind is just right and the insides are the juiciest."
@@ -1864,10 +2058,13 @@ label BE010_c1:
     jump daymenu
 
 label BE010_c2:
+    $setFlag("BE010_grope")
     MC "Well, if you insist."
     "At Honoka's pleading, I reached out towards her chest. It was only when my hands were an inch or so away that I realized I had no idea what I was doing. Was I supposed to just push my palms in? Or should I try and support them from the bottom?"
     MC "You know, this will be my first time doing this."
     BE "Well, then I'm honored to be your first."
+    if getFlag("BE008_touch"):
+        BE "Buuut, no tickling!~"
     MC "Oh, please don't say it like that. It's going to make this sound way naughtier than it already is."
     show cg BE010_pov3:
         subpixel True
@@ -1888,19 +2085,25 @@ label BE010_c2:
     "They took a slight bit more effort to move than I thought they would, and when I finally pulled my hands away, I got to see them bounce for a few seconds before stopping."
     MC "Wow."
     hide cg
-    show BE happy at center
+    show BE wink at center
     with dissolve
-    BE "Heh, heh. Get yourself a good handful? How did they feel? Were they as soft as you imagined? Were they warm? Tell me!"
+    if getFlag("BE005_feel"):
+        BE "Sooo... got an answer to your question?"
+        MC "Y-Yeah..."
+        BE "Were they as soft as you imagined? Were they warm? Tell me!"
+    else:
+        BE "Heh, heh. Get yourself a good handful? How did they feel? Were they as soft as you imagined? Were they warm? Tell me!"
     MC "Whoa, um, well. They're... big?"
-    show BE happy at center, Transform(xzoom=-1) #BE smug
+    show BE guilty at center, Transform(xzoom=-1)
     BE "And?"
     MC "Soft?"
     show BE disoriented at center, Transform(xzoom=1)
     BE "Yes, yes, and?"
     MC "I, I, I don't... they're awesome?"
-    show BE happy
+    show BE aroused
     BE "Thaaat's the ticket. Boobs are awesome, aren't they?"
     MC "Well. Not by default, no."
+    show BE happy
     BE "Ah, you're saying they have to be at my size to be any good at all?"
     MC "Not necessarily. Yours definitely... transcend most sizes though. And probably eclipse a lot of them in softness too. They've bumped into me before but, it really feels different in the hand compared to the back of the head."
     show BE worried
@@ -1915,7 +2118,7 @@ label BE010_c2:
     MC "Hey, Honoka?"
     BE "Yeah?"
     MC "In all seriousness, why did you ask me to grab your breasts?"
-    show BE happy #BE Smug
+    show BE smug
     BE "Oh, is that what happened?"
     MC "Yeah, it is."
     BE "Ah, ah. Think back, Kei-chan. I just asked you to {i}touch{/i} them. You could have easily just poked them, and that would have sufficed. Or even just gave them a quick little grope."
@@ -1941,16 +2144,18 @@ label BE010_c2:
     BE "And I like that kind of guy."
     hide BE with dissolve
     "With that, Honoka shut the door behind her, leaving me to wonder what just happened."
-    $setAffection("BE", 1)
+    $setAffection("BE", 2)
     jump daymenu
 
 label BE010_c3:
+    $setFlag("BE010_silence")
     MC "..."
     "I just couldn't say anything. My mouth felt like it dried up. Something about this was wrong. I wasn't sure what her game was, but I felt like the smart thing to do was just shut up."
     hide cg
     show BE neutral at center
     with dissolve
     stop music fadeout 1.0
+    show BE doubt
     BE "Hello, Kei-chan?"
     "The only sound that managed to come out of my mouth was a weak, guttural stutter."
     show BE sad
@@ -1964,86 +2169,255 @@ label BE011:
     $setProgress("BE", "BE012")
     scene Track with fade
     play music Busy
-    "It was another gorgeous day here at Seichou Academy."
-    "Though the weather as of late was beginning to edge towards the cooler side of temperatures, the sun was still bright enough, and warm enough, that many people were still hanging around outside in summer clothing."
-    "I'd heard that Honoka's soccer club was having another game today, so I thought it'd be nice to pay her another visit."
-    "I'd brought along a sweatshirt in case it did begin to get too cold, but if I figured out some cheers again, I'd have some reasons to move around and get the blood flowing."
-    MC "Huh, wonder where Honoka is."
-    "I hadn't been to enough games of soccer to recognize most of the players, but there was a certain brunette friend that wasn't visible in the masses."
-    MC "Huh. I wonder if she's sick or something? Maybe I should go check on her. Maybe there's a place around here that sells chanko, a bowl of that always helps when I'm sick."
-    "I soon found out that Honoka wasn't sick, because two large spheres pressed against my shoulders from above me."
-    show BE happy at center with dissolve
-    BE "Hehe, no I'm not sick. But for future reference, if I do get sick, I much prefer chocolate to feel better."
+    "It was another gorgeous day as the sun shone down on the campus, a few clouds floating by in the sky casting their shade down to the earth as the wind billowed through the hills."
+    MCT "{i}Brr.{/i} Maybe I should have brought a jacket today? {w}Too late now."
+    if isEventCleared("MC005"):
+        "After a few days off for Golden Week, I was getting back into the swing of things. It was a hell of a long week, and I had to blitz through Children's Day prepping for that test-"
+    "but that's just what happens when that's a future Kei problem from the past..."
+    "I remembered that Honoka's soccer club was having practice today, so I thought it'd be nice to pay her another visit."
+    "She won the match and absolutely seemed over the moon about that when she was celebrating, but..."
+    "But when we talked after the fact she sounded a bit down about the club, and I couldn't put my finger on why."
+    "If something was holding her down, I figure asking her about it could help."
+    "That said... looking around yielded little fruit as I put my hand over my brow."
+    MCT "Huh, wonder where Honoka is?"
+    "I gazed out at the pitch and watched as girls played and guys cheered on. One even held up a large banner as he cheered for Koneko."
+    MCT "Must be that Takeda guy Honoka was talking about..."
+    if getFlag("BE009_RegularChant") or getFlag("BE009_BoobChant"):
+        MCT "Seems nice but... isn't that a bit too much?"
+    if getFlag("BE009_NoChant"):
+        MCT "Oh he definitely did something to piss her off..."
+    "I hadn't been to enough games of soccer to recognize most of the players besides Akibara-san and the gyaru captain, but there was a certain brunette friend that I wasn't noticing amongst the masses."
+    MCT "Huh. I wonder if she's sick or something? Maybe I should go check on her..." 
+    MCT "Maybe I could find a place around here that sells chanko? A bowl of that always helps when I'm sick."
+    MCT "I should probably text her first though... would that be awkward?"
+    "Suddenly I could feel some things that were large and spherical pressed against my shoulders, which were two big hints that Honoka wasn't sick after all."
+    show BE neutral with dissolve
+    MC "There you are. Here I thought you came down with the titchies."
+    show BE happy
+    BE "Hehe, no I'm not sick."
+    MC "And here I was thinking of getting you a bowl of chanko to help."
+    BE "Nah. If I do get sick, I much prefer chocolate to feel better."
     MC "I'm fairly certain that has no basis in fact."
-    BE "Hey, I don't control what my body does. In more than one way."
-    "Honoka stuck her tongue out in a joking matter, before sliding off the bleacher above me to join me on my row."
+    show BE wink
+    BE "Hey, I don't control what my body does." 
+    show BE shrug
+    BE "In more than one way."
+    show BE angry
+    "Honoka stuck her tongue out in a joking manner, before sliding off the bleacher above me to join me on my row."
+    show BE neutral
     MC "Well, if you're not sick, mind explaining why you're not on the soccer field? You did great the last time I saw you play."
     show BE sad
-    BE "Ah, yeah. Sorry, I guess I forgot to tell you. I decided to quit the soccer club."
+    BE "Ah, yeah. Sorry, I uh... I kinda... just resigned from the club."
     MC "Huh? Why?"
     show BE neutral
-    BE "Honestly it was just getting a bit boring. No, boring isn't the right word. It was still exciting going up against another team. But, I guess I felt like I wanted something more."
-    MC "So you're not going to join another club?"
+    BE "Honestly it was just getting a bit boring. {w}No, boring isn't the right word. {w}It was still exciting going up against another team, learning about teamwork, the thrill of making those goals, seeing the ball zoom into the net; it was all great!"
+    BE "But... I guess I felt like I wanted something more."
+    show BE sad
+    BE "I dunno if I fully get it, but..."
+    BE "I just kinda can't force it, y'know?"
+    BE "That wouldn't be fair to anyone."
+    MC "So you're done with doing a club?"
     show BE happy
-    BE "Oh no no! I'm definitely going to join another club. I've already got a few that I'm thinking of joining. Soccer was fun, but, how do I put this? Oh!"
+    BE "Oh no no! I'm definitely going to join another club. I've already got a few that I'm thinking of joining. Soccer was fun, but, how do I put this? {w}Oh!"
     show BE neutral
     BE "It was just something I'd already done before, you know? You and I used to play all the time and I never really stopped liking it."
-    BE "I just felt it was time to move onto something else. We're in this huge school after all, with dozens of clubs. Something out there's just bound to be right for me."
+    BE "Pretty sure I mentioned that a while back, right?"
     MC "So, you just quit because of your past experience with it then?"
     show BE happy
     BE "Yep, that's it!"
+    BE "I just felt it was time to move onto something else. We're in this huge school after all, with dozens of clubs. Something out there's just bound to be right for me."
+    MC "Are you sure it wasn't because it was getting harder to see the soccer ball?"
+    show BE confused
+    BE "Eh?"
+    MC "I mean, you're a growing girl, ya know? Soccer can't be the easiest thing in the world when you look down and just can't see the soccer ball. Your, uh, {i}endowments{/i} were probably getting in the way, weren't they?"
+    show BE guilty
+    BE "{i}Pff{/i}. Kei-chan, always thinking about boobs. {w}I know they're magnificent. But, no, that wasn't the reason. I just needed a change. That's all."
+    if getFlag("BE009_RegularChant"):
+        MC "Ah okay. Fair enough. {w}Yeah, I uh, sorry I didn't mean to imply anything. Trust me, I had a whole list of non-boob-related chants all ready for you to cheer you on."
+        MC "They're all going to go to waste now! Whatever club you do next I'll have to come up with new ones."
+        MC "Unless you end up in like, the chess club or something."
+        BE "Are you kidding? You better come up with cheers for that, or it'd be boring otherwise!"
+        MC "You know chess matches are supposed to be quiet, right?"
+        show BE angry
+        BE "Kei-chan if, heaven forbid, I join a chess club, I demand that you call me the Castling Castellan!"
+        MC "I... I don't even know what that is."
+        show BE happy
+        BE "Then come up with something better, because that was obviously terrible."
+        pause 1
+        show BE sad
+        BE "..."     
+    elif getFlag("BE009_BoobChant"):
+        MC "Well, there's a list of chants I gotta throw out now."
+        show BE unique
+        BE "All boob related?"
+        MC "Every one."
+        show BE happy
+        BE "ANY of them workable?!"
+        MC "Hmm..."
+        MC "I bet I could still come up with some."
+        show BE smug
+        BE "Hard mode. Chess club. Go."
+        MC "Aw, fuck. Wasn't {i}actually{/i} expecting that."
+        show BE neutral
+        BE "Hey, you put this on yourself. They all gotta be about my honkers, huh?"
+        MC "You dare doubt me? I'm a savant!"
+        show BE happy
+        BE "More like a one trick pony."
+        MC "Hmmm... boob related chess puns... what could I chant?"
+        BE "Hmmm... Chess-Tickles?"
+        MC "I am NOT saying that."
+        BE "Booby Fischer?"
+        MC "STOP."
+        MC "Those are puns, not chants. You're worse at this than I am."
+        show BE happy
+        BE "HEHEHEHEHEH~"
+        pause 1
+        show BE sad
+        BE "..."
+    elif getFlag("BE009_NoChant"):
+        MC "Fair enough, I didn't mean to imply anything. You have my word I'll make something cheery that doesn't get confusing. Now, we should probably watch the game now, huh?"
+        show BE neutral
+        BE "Sounds good to me."
+        BE "Just so long as you actually {i}DO{/i} chant for me, eh?"
+        MC "I knooooow."
+        show BE happy
+        BE "Seriously! Takeda-san has this whole banner and he's still chanting for Koneko-chan."
+        MC "I-I just... don't know what to say."
+        BE "At this point, I'd accept 'Chee-Gyu-Don! Chee-Gyu-Don!', y'know?"
+        MC "... C-Can I-"
+        BE "No."
+        pause 1
+        show BE sad
+        BE "..."
     menu:
-        "Are you sure it wasn't because it was getting harder to see the soccer ball?":
+        "Are you sure you want to leave the club?":
             jump BE011_c1
-        "It's okay, that club was dumb anyway.":
+        "Maybe that's for the best?":
             jump BE011_c2
-        "Oh, makes sense. Hope you find a new club soon.":
+        "Hope you find a new club soon.":
             jump BE011_c3
 
 label BE011_c1:
-    MC "Are you sure it wasn't because it was getting harder to see the soccer ball?"
+    MC "... Honoka."
     show BE neutral
-    BE "Eh?"
-    MC "I mean, you just went through a sizable growth spurt. Soccer can't be the easiest thing in the world when you look down and just can't see the soccer ball. Your, uh, endowments were probably getting in the way, weren't they?"
+    BE "Hm?"
+    MC "Are you sure you want this?"
+    show BE sad
+    BE "..."
+    "Honoka looked down quietly at her feet for a moment before looking up at me in concern."
+    show BE doubt
+    BE "What... do you mean?"
+    MC "Well, I mean, you just did so good and this seems so sudden..."
+    BE "... Yeah... yeah the girls said so too."
+    MC "Your team?"
+    BE "Mhm."
+    BE "It sucks but like..."
+    show BE neutral
+    BE "Have you ever had to stick with something you just don't have your heart in anymore?"
+    BE "Had to just... keep going for the sake of others?"
+    MC "Mm..."
+    show BE doubt
+    BE "If I let myself feel like that and just kept on putting forward that energy... it would just hurt everyone in the long term, no matter how good I am."
+    MC "Yeah... and the longer you let that linger..."
+    show BE sad
+    BE "The more it will hurt."
+    MC "I getcha..."
+    BE "..."
+    show BE doubt
+    BE "Does that make me a bad person?"
+    MC "Huh? What do you mean?"
+    BE "... Eh, it's probably nothing."
+    show BE neutral
+    BE "Still, I know coach... coach is gonna miss me."
+    MC "Coach... {w}coach?"
+    BE "Y-Yeah, the guy."
+    MC "... What's his name?"
+    if getFlag("MC005_readbrochure"):
+        BE "Um... Saburo-"
+        MC "Nope. That's the school founder."
+    if getFlag("Meet_Naoki"):
+        BE "Shit. Naoki Sum... sum..."
+    else:
+        BE "Shit. Sum... sum..."
+    MC "Not even close."
+    BE "... Sangonomiya-sensei?"
+    MC "Who?"
+    BE "... Hey, I tried."
+    MC "Heh."
+    show BE neutral
+    "It was subtle, but I saw a smile creep up on her face..."
+    BE "... Alriiight, I give up. What is it."
+    MC "Oh, I don't know."
+    show BE surprised
+    BE "Wha- YOU STINKER!"
+    MC "Heheh!~"
+    $setAffection("BE", 1)
     show BE happy
-    BE "Pff. Kei-chan, always thinking about boobs. I know they're magnificent. But, no, that wasn't the reason. I just needed a change. That's all."
-    MC "Ah okay. Fair enough. Yeah, I uh, sorry I didn't mean to imply anything. Trust me, I had a whole list of non-boob-related chants all ready for you to cheer you on."
-    MC "They're all going to go to waste now! Whatever club you do next I'll have to come up with new ones."
-    MC "Unless you end up in like, the chess club or something."
-    BE "Are you kidding? You better come up with cheers for that, or it'd be boring otherwise!"
-    MC "You know chess matches are supposed to be quiet, right?"
-    show BE angry
-    BE "Kei-chan if, heaven forbid, I join a chess club, I demand that you call me the Castling Castellan!"
-    MC "I... I don't even know what that is."
+    "Honoka reached out to grab my cheeks as I held my arms out to block her..."
+    "Only for the sound of cheering to catch her attention as she looked out at the pitch."
+    BE "Oh... OH! GOOO KONEKOOOOO!"
+    "Honoka and I looked at the pitch. Koneko stood over the ball and made a powerful swing. It arrowed toward the top corner with the net snapped taut. For a second the only sound was the ball still spinning in the net."
+    show BE surprised
+    BE "UOOOH!"
+    BE "SWEET PENALTY KICK, KONEKO! WOOO!!"
+    MC "DANG! That was a good kick."
     show BE happy
-    BE "Then come up with something better, because that was obviously terrible."
-    MC "You have my word I'll make something cheery that doesn't get confusing. Now, we should probably watch the game now, huh?"
-    BE "Sounds good to me."
+    BE "Hehe, yeah..."
+    BE "I'm leavin' em in a good place."
+    MC "Heh, you sure are."
+    "I put my hands in my pockets as I sat with Honoka for a moment. Slowly, she raised up her fist and gave me a soft punch on the shoulder."
+    BE "On to the next one."
+    MC "Any ideas so far?"
+    BE "Eh, I got a few..."
     jump daymenu
 
 label BE011_c2:
-    MC "It's okay, that club was dumb anyway."
-    $setAffection("BE", -1)
-    show BE neutral
-    play music Tension
-    BE "Excuse me?"
-    MC "I mean, it, um, why do you look angry?"
-    show BE angry
-    BE "Because, Kei-chan. I was literally just in that club. Are you saying I'm dumb because I was in it?"
+    MC "Hm... well, maybe it's for the best, ya know?"
+    show BE doubt
+    BE "Huh? Why? It's not like I sucked at it or anything..."
     MC "What?! No, no, not at all. I was just trying to make you feel better."
-    BE "I didn't leave the club on bad terms, Kei-chan. I liked a lot of the people I played with. It's not like I just walked out and never thought I'd see them again. I came here to watch them play."
-    MC "I, I'm sorry. I didn't think that through."
+    BE "I mean more like..."
+    BE "..."
+    "Honoka went silent as she looked down before, with a frustrated look, scratching the back of her head."
+    BE "Geez... for the best? {w}Maybe... {i}uuggh,{/i} {w}Why does this have to be so confusing."
+    MC "... I, like, wasn't trying to upset you, just... show support, y'know?"
+    BE "Oh, nah, I know."
+    BE "It's not really anything, just like..."
     show BE sad
     BE "It was hard to leave it, you know? I knew it was the right thing to do, what I wanted to do. But that didn't make it any easier, regardless of how short my time there was."
-    MC "You're, you're absolutely right, Honoka. I'm sorry, I, I just shouldn't have said anything."
     show BE neutral
-    BE "Yeah well, it's, it's fine."
-    "It was easy to see that it wasn't fine."
-    MC "I'm sorry. Here, I don't want to sour your mood anymore."
+    MC "..."
+    BE "..."
+    MC "You all good?"
+    BE "... Yeah! I always bounce back, ehe!~"
+    BE "Just uuuh..."
+    BE "Gonna take some time to think, ya know?"
+    MC "Do we uh..."
+    MC "Still have plans to, y'know..."
+    MC "Do the study session?"
+    BE "Oh, yep! See you, uh... see you then."
+    MC "..."
+    BE "..."
+    MC "I uh... I'll leave ya to it."
+    BE "Totally!"
     "I stood up to leave the game."
-    MC "I'm really sorry for what I said, Honoka. Here, enjoy the game, I hope you have fun, sincerely."
-    hide BE with dissolve
-    "I tried not to look back at the bleachers as I left the soccer field. Honoka was never the type to hold grudges, so I didn't think this would come back to bite me later. But I still felt like an idiot saying what I said..."
+    BE "..."
+    show BE doubt
+    BE "You know, you-"
+    BE "..."
+    show BE sad
+    BE "Sorry. It's nothing."
+    MC "...  M-Mm..."
+    "Honoka and I looked at the pitch. One of the strikers stood over the ball and made a powerful swing. It arrowed toward the top corner with a net snapped taut. For a second the only sound was the ball still spinning in the net."
+    show BE surprised
+    BE "UOOOH!"
+    BE "SWEET PENALTY KICK, KONEKO! WOOO!!"
+    MC "Dang! Well, you're leaving 'em in a good place."
+    BE "... Hehe, yeah..."
+    BE "As for myself..."
+    BE "There's always tomorrow."
+    MC "... Yeah."
+    "Quietly, we kept watching before, after a moment, I silently walked back to my dorm and gave Honoka some room to think."
     jump daymenu
 
 label BE011_c3:
@@ -2052,18 +2426,93 @@ label BE011_c3:
     BE "Thanks! I hope so too. Any recommendations?"
     MC "Hm. I haven't really looked around all that much myself in terms of clubs. If there's any sort of video game club that would be fun."
     show BE neutral
-    BE "Yeah. It would. But, I think I really want to stick to something athletic. It's good for exercise, you know? Plus it's always nice to get outside."
-    MC "That's a good point, but the weather seems like it's going to get cool soon. You may want to look at something that would keep you inside for the semester."
-    BE "I guess that would cut out things like baseball, right?"
-    MC "Yeah, baseball would definitely be a no-go. What about, um, basketball? I know we have one of those here."
+    BE "Yeah, that's called the Go Home Club."
+    if isHighestSkill("Athletics"):
+        MC "Ahh... hmmm." 
+        if getAffection("BE") >=8:
+            MC "Well, you brought up judo club earlier. Why not that?"
+            BE "... Did I?"
+            MC "Yeah. Maybe giving it a try wouldn't hurt?"
+        else:
+            ME "Oh! I got it, how about the judo club?"
+            show BE confused
+            BE "... Wait, didn't we already talk about this?"
+        show BE neutral
+        BE "I'm not built like you, I'm a dainty little flower! Plus I don't wanna be flat chested after a slam, remember?!"
+        MC "Pft."
+        show BE flustered
+        BE "D-Don't make that noise!"
+        MC "Gach- s-sorry."
+        show BE happy
+        BE "Pssh."
+        BE "Either way, I'm not strong like you, so I'd probably get sent to suplex titty."
+        MC "... Were... you trying to say 'suplex city' just now?"
+        show BE seductive
+        BE "You heard me."
+    elif isHighestSkill("Academics"):
+        MC "Hmmm..."
+        BE "What are ya thinkin' with that brain of yours?"
+        MC "Literature club?"
+        show BE confused
+        BE "..."
+        MC "What?"
+        BE "Dude really?"
+        MC "Whaaaat?"
+        show BE neutral
+        BE "What the hell were you thinking recommending me to the literature club?"
+        show BE angry
+        BE "Real original buddy."
+        MC "Psssh. I think it's original."
+        show BE neutral
+        BE "Mhm. I go from playing soccer to reading manga?"
+        MC "No, literature."
+        show BE happy
+        BE "Manga is literature!"
+        MCT "..."
+        MCT "Yeah, she may have a point."
+    elif isHighestSkill("Art"):
+        MC "Hm... well, if you're interested..."
+        BE "Oh? What do ya got in mind?"
+        MC "I've been doodling a lot recently, so what if..."
+        BE "We both try out the art club together?"
+        MC "Yeah! Exactly."
+        MC "Er, well, I mean, I am currently trying to figure stuff out myself, but... yeah! I think you'd like that."
+        show BE happy
+        BE "...."
+        MC "You're gonna draw dicks."
+        show BE smug
+        BE "I'm gonna draw dicks."
+        MC "Ooookay, no on the art club."
+        show BE guilty
+        BE "... Still gonna draw dicks."
+    BE "But, I think I really want to stick to something athletic. It's good for exercise, you know? Plus it's always nice to get outside."
+    MC "That's a good point, but are you sure you wanna run around in the heat all summer?"
+    BE "Uhh, do you know who you're talking to?"
+    MC "The girl who got so hot when we played down by the river one year that she thought she saw the ghost of a woman in a wedding dress and wouldn't shut up about it for a year?"
+    show BE scared
+    BE "...Dude, she didn't have a jaw. I almost passed out."
+    MC "SHE WASN'T REAL, IT WAS A HEATSTROKE!"
+    show BE doubt
+    BE "I dunno man..."
+    MC "You wanna risk it again?"
+    show BE neutral
+    BE "... Fair point."
+    MC "How about track and field?"
+    show BE guilty
+    BE "You just wanna see my boobs bounce."
+    MC "Heeey! Yesn't!"
     show BE happy
-    BE "Basketball. Yeah, that might be a good idea. Hm, maybe I'll look into that then."
+    BE "Pff!"
+    BE "Hmm... maybe softball?"
+    MC "Maybe..."
+    "Honoka and I looked at the pitch. One of the strikers stood over the ball and made a powerful swing. It arrowed toward the top corner with a net snapped taut. For a second the only sound was the ball still spinning in the net."
     show BE surprised
-    BE "Ooh, Koneko-chan just scored a goal already! Woo, go Koneko!"
+    BE "UOOOH!"
+    BE "SWEET PENALTY KICK, KONEKO! WOOO!!"
     MC "Oh wow, what? Dang that was quick. I guess I should be paying attention, huh?"
     show BE happy
     BE "Hehe, yeah, come on. Let's keep watching, this should be fun!"
-    MC "Yeah looks like a good game, go Koneko!"
+    MC "Yeah, go Koneko!"
     $setAffection("BE", 1)
     jump daymenu
 
@@ -2749,13 +3198,15 @@ label BE013:
     "Honoka dashed over to a darker-skinned girl and threw herself into a strong hug that squeezed the blonde tight and made it look like her spine was about to snap."
     Koneko "Oof, like, what are you doing here, Honoka?"
     show BE neutral
-    BE "I'm hanging out with Kei-chan. Kei-chan, this is Koneko, she's in the soccer club."
-    MC "Oh, oh, cool!"
+    BE "I'm hanging out with Kei-chan. Kei-chan, this is Koneko Sakuma, she's in the soccer club."
+    MC "Oh, oh, cool! I'm Keisuke Hotsure. You're the captain, yeah?"
     "I extended my hand to shake hers. Every finger on Koneko's hand was studded with rings, and at least three bracelets on each wrist. Her hair was clearly dyed, and her makeup was thick, to say the least."
-    Koneko "Yep. You may know me as the, like, gal who scored the winning goal this last game."
-    MC "I do, in fact. Good to meet you."
-    Koneko "Oh yeah, totes same."
-    Koneko "Shame we won't have the chance to hang out more, though. You sure you wanna leave the soccer club, Honoka? You're, like, pretty good."
+    Koneko "Yep! Didn't know if you knew I was on the team."
+    MC "I do, in fact, I saw ya on the pitch. Good to meet you."
+    Koneko "Oh yeah, totes same. Did you see that awesome, super cool penalty kick I did on the last practice?"
+    MC "Heh, yeah that was something."
+    Koneko "Shame we won't have the chance to hang out more, though. You sure you wanna leave the soccer club, Honoka? You're, like, pretty good. You totally kicked the last match."
+    Koneko "Hell, you won us the match! Akibara won't stop yapping about it!"
     show BE sad
     BE "... Mm..."
     "Honoka looked down for a moment before rubbing her arm. Right before it could linger on an awkward pause, however, she perked up."
@@ -4120,7 +4571,7 @@ label BE021:
     $setProgress("BE", "BE022")
     $setBEOutfit(OutfitEnum.ATHLETIC)
     $setMCOutfit(OutfitEnum.ATHLETIC)
-    scene Woods
+    scene Woods Entrance
     show BE happy
     with fade
     play music HigherEdu
@@ -5391,7 +5842,7 @@ label BE025:
     $setTimeFlag("XX25")
     $setProgress("BE", "BE026")
     $setBEOutfit(OutfitEnum.ATHLETIC)
-    scene Field with fade
+    scene Woods Entrance with fade
     play music Schoolday
     "As much as I wanted to be close to the action for Honoka's archery competition, I had to keep a good distance away from the archers. Not just for safety's sake, but the whistling happened frequently enough that it bothered me to no end."
     "It was a simple enough contest. No other school was involved. Just a way for the archery club members to see how they did against one another. The targets were placed at a competitive distance. "
@@ -16379,25 +16830,31 @@ label BE059:
     show BE sad
     with fade
     play sound Bell
-    BE "S-Sorry, Nakayama-san...!"
+    BE "S-Sorry, Kinoshita-san...!"
     show BE doubt
     extend " {size=-6}...Again.{/size}"
-    Genji "... It's fine, Inoue-san. I'm not really built for cooking."
-    BE "{size=-6}... Apparently, neither am I.{/size}"
-    if getFlag("Meet_Genji"):
-        "That was the fourth instance of Honoka apologizing for bumping into Genji." 
+    if getFlag("BE_COOKING"):
+        "Ushio" "... It's fine, Inoue-san. I'm not really built for cooking."
     else:
-        "That was the fourth instance of Honoka apologizing for bumping into Nakayama-san." 
+        "Kinoshita" "... It's fine, Inoue-san. I'm not really built for cooking."
+    BE "{size=-6}... Apparently, neither am I.{/size}"
+    if getFlag("BE_COOKING"):
+        "That was the fourth instance of Honoka apologizing for bumping into Ushio-san." 
+    else:
+        "That was the fourth instance of Honoka apologizing for bumping into Kinoshita-san." 
     show Takamura neutral at Position(xcenter=0.75, yalign=1.0)with dissolve
     Takamura "..."
     BE "Don't worry about cleaning up, I can stay behind and clean up our cooking station."
-    Genji "Thanks."
+    if getFlag("BE_COOKING"):
+        "Ushio" "Thanks."
+    else:
+        "Kinoshita" "Thanks."
     hide Takamura with dissolve
     "That day's cooking period was pretty rough. Takamura-sensei had assigned us a meal of shrimp tempura with some fried gyoza and inari sushi on the side."
     "I decided to hang back with Honoka as she began scooping up clumps of spilled sushi rice and gyoza filling."
     MC "Anything I can help with?"
     show BE sad
-    BE "Nah. I got it. I feel bad enough for giving Nakayama-san a hard time as he was trying to fry up our food for us since uh..."
+    BE "Nah. I got it. I feel bad enough for giving Kinoshita-san a hard time as he was trying to fry up our food for us since uh..."
     "Honoka gestured to her prodigious front."
     show BE worried
     BE "... Y'know?"

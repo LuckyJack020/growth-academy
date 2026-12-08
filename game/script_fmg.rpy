@@ -1211,7 +1211,8 @@ label FMG011:
     "It was a cloudy day, but I figured it would be nice to just walk around the school despite that."
     "...At least, until it started raining."
     "I huffed it over to the closest door back inside that I could find, not wanting to deal with a drenched head of hair or the frizz from the damp air even if I did manage to stay dry."
-    scene Recreation with fade
+    scene Recreation Room with fade
+    $setFlag("VisitedRecreationRoom")
     if getFlag("MC005_readbrochure") and not getFlag("MC005TM"):
         "To my surprise, I stumbled smack dab into the rec room on campus that I had only known about from the brochure they gave us when we first arrived. I was hoping to find it walking around the school, a slight silver lining to the situation."
         MC "How old is this place, anyway?"

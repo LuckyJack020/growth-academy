@@ -18098,7 +18098,9 @@ label WG061S:
         WG "I wish this could happen under less embarrassing circumstances, but could you come in the shower with me. I require a second pair of hands for some areas."
         MCT "Who am I to turn this opportunity down?"
         MC "Sure thing, give me a minute."
+        $setMCOutfit(OutfitEnum.NUDE)
         "Like a man possessed, I tossed my clothes onto the floor, before scampering into the bathroom."
+        scene Bathroom PRGWG with fade
         "Before now I had never considered what Alice's bathroom would look like. Though seeing a floor to ceiling shower that took up the entire back wall was still more than I could've guessed."
         $setWGOutfit(OutfitEnum.NUDE)
         play music Love
@@ -18282,7 +18284,8 @@ label WG061S_C2_1:
     MC "Oh sure. Mind if I borrow a towel? I can't say I intended to take a shower while here."
     WG "Of course, they are in the basket next to the sink."
     "As I stepped out I gently ran my hand against the front bulge of her belly. The simple action caused her to flinch. Stifling a chuckle, I closed the shower door and grabbed a towel."
-    hide WG with dissolve
+    scene Dorm WG with fade
+    $setMCOutfit(OutfitEnum.DEFAULT)
     play music Sunset
     "Once dry and reclothed, I continued my task of cleaning up the discarded scraps and dishes."
     "The sound of the shower eventually stopped and the audible thuds of Alice walking around replaced it. The gentle shuddering of the floor below me was a strange sensation, but relaxing in an odd sort of way."
@@ -22988,8 +22991,7 @@ label WG076:
     MCT "Just what the hell is going on here? {w}Wait, don't tell me..."
     WG "Keisuke? Is that you?"
     $setWGOutfit(OutfitEnum.NUDE)
-    hide PRG with dissolve
-    #scene WG-PRG bathroom with fade
+    scene Bathroom PRGWG with fade
     "Sensing a slight bit of desperation in Alice's call out, I immediately walked towards her voice and through the bathroom door."
     $ persistent.unlock_cgWG076 = True
     show cg WG076 with dissolve
@@ -23201,8 +23203,7 @@ label WG076:
     "Can't say I took a shine to being called \"little guy\", considering I'm at least average height by any reasonable metric, but I appreciated her eagerness to help me all the same."
     scene Dorm Exterior with fade
     "I ran back just about as fast as my freezing legs could carry me to Alice's dorm. I hoped Akira hadn't beat me to the punch or else I figured she might get impatient and just rip Alice out of the tub without a good plan."
-    scene Dorm WG
-    #scene WG-PRG bathroom with fade
+    scene Bathroom PRGWG
     show FMG neutral at Position(xcenter=0.75, yalign=1.0)
     with fade
     play music WG
@@ -27689,7 +27690,7 @@ label WG085:
     pause .5
     play music Stardust
     $setWGOutfit(OutfitEnum.NUDE)
-    scene Dorm WG
+    scene Bathroom PRGWG
     show WG neutral at Position(xcenter=0.5, yalign=1.0), Transform(xzoom=-1)
     with fade
     WG "Could you grab the luffa, Dear?"
@@ -34613,6 +34614,7 @@ label WG102:
     "With her move out date being today, that meant the arrival of her new full time personal assistant, as well as a full team to facilitate the logistics of her travel."
     "With her entourage in tow, my services were no longer needed, which is why she told me to get some rest today."
     MCT "Well... No sense in staying in bed, gotta get up anyway."
+    scene Bathroom with fade
     "I walked into the bathroom, to see the worst case of bed head I'd had in a while. I must have been tossing and turning a lot last night, cause my hair was looking wild as hell and all over the place."
     "On mornings like these, it was still hard for me to believe that was me in the mirror."
     "Attempting to tame the tangled mess with my brush, the tugging on my hair strands all the way down into my skull was a less-than-gentle reminder that no, the past year was in fact {i}not{/i} a dream."
