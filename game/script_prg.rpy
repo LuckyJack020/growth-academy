@@ -48128,8 +48128,753 @@ label PRG067:
     scene black with fade
     jump daymenu
 
-
 label PRG068:
+    $setProgress("PRG", "PRG069")
+    play music ChangingSeasons fadein 2.0
+    scene Dorm Exterior with fade
+    show PRG neutral with dissolve
+    MC "This way, my lady."
+    PRG "So polite..."
+    "I held the door for Aida, letting her out of the hall of the dorms and into the open air."
+    "True to our words, we'd spent Wednesday studying hard, of course taking breaks here and there for our own sanity."
+    "Then, by Aida's suggestion, we'd gone to bed early to get some good rest before the test the next day."
+    "There may have been something to that, actually, as I felt fit enough to jog around campus."
+    MC "Ach. Cold out here today."
+    PRG "Y-Yeah. I..."
+    show PRG worried
+    "Aida glanced down, craning her neck a little."
+    MC "They aren't showing."
+    show PRG neutral
+    PRG "I-I was just making sure."
+    MC "I'll keep an eye out. Just to make sure, you know. Can't be too careful."
+    show PRG blush-2
+    PRG "D-Do you just want to look?"
+    MC "Can you blame a guy?"
+    MC "When would I not want to look at you?"
+    PRG "Um... w-when I'm laying in bed asleep, and my hair is all messy. And my mouth is slightly open, and I'm drooling a little?"
+    MC "Mmm... nah. I'd still be looking."
+    MC "From the times I've gotten up before you, you're a pretty cute sleeper."
+    show PRG neutral
+    PRG "How can anyone be a cute sleeper?"
+    MC "When they make cute little grunts when they're asleep. And when they exhale and it kind of blows their hair a little."
+    PRG "I-I do that?"
+    MC "Mhm. Like little sleep whimpers. And as for the hair, it's mainly those little pieces that hang over your cheeks."
+    PRG "... I-I don't curl my hair or anything. These two pieces kind of just flip that way a lot."
+    show PRG unique-happy
+    PRG "I do pull them behind my ears sometimes when I'm eating or cooking, though. So I don't get hair in my food. They're probably trained that way now."
+    MC "Yeah... not fun. The hair in the food, I mean."
+    show PRG neutral
+    PRG "Oh, speaking of, do you know what time it is, Baby?"
+    MC "Hm? It's uh..."
+    "I took my phone out."
+    MC "Got about... 20 minutes till class?"
+    PRG "Could we stop at the cafeteria before we go?"
+    MC "Sure. Hungry?"
+    PRG "Mhm. I feel a little... lightheaded. I-I think I just need to eat something."
+    MC "Yeah, let's get you something, then."
+    "I went beside her and took her hand."
+    scene Cafeteria with fade
+    "We kept on our way toward the campus, and headed into the main doors."
+    "Coming into the cafeteria, Aida went toward one of the vending machines, pausing."
+    show BE happy with dissolve
+    BE "Oh! Morning, guys!"
+    PRG "Hi!"
+    MC "Sup?"
+    show BE neutral
+    BE "Nothin'. Getting my morning coffee."
+    "Honoka took her can out from the vending machine and stepped aside so Aida could get at it, popping the can and taking a sip."
+    BE "How are you guys feeling about this test?"
+    MC "Not bad, to be honest. We studied most of yesterday, so I think we both should do fine."
+    show BE sad
+    BE "Nnnnn... I should have done that."
+    BE "Ech, history isn't my thing anyway. Still, could have been more productive, I guess."
+    MC "What did you do?"
+    show BE happy
+    BE "... Went to see a movie."
+    PRG "Oh! Which one?"
+    BE "Spireania. It's like a movie about a vampire hunter who breaks into a castle, and he finds out he's-"
+    show PRG surprised
+    PRG "W-Wait!"
+    show BE surprised
+    BE "Huh?"
+    PRG "S-Spoilers!"
+    BE "You wanna watch it?"
+    show PRG happy
+    PRG "It sounds good!"
+    show BE neutral
+    BE "Ehh... Girl, it was {i}so{/i} campy. Like, I just stopped caring after awhile."
+    PRG "I like movies like that sometimes."
+    BE "So do I, but this one just didn't hit the spot."
+    show BE happy
+    BE "But! But, but, but, Kei-chan! I {i}did{/i} see an ad for a new movie coming out in like two weeks that you might like!"
+    MC "Which one?"
+    BE "The Ultra Alley Brawlers MOVIE!"
+    MC "Didn't they make one in the 90's that was like trash?"
+    BE "They did, yeah. But, this one looks super cool! The girl who plays Lun-Chi apparently worked out every day for like six months and did a hardcore diet just to get her arms big enough to play her."
+    MC "Damn."
+    MC "I mean, I'd go just to see it on the big screen."
+    PRG "Is that that game we played in the arcade together?"
+    BE "Yeah! I'm surprised you remembered the name!"
+    show PRG blush-2
+    PRG "It... kind of stands out."
+    BE "... Good point."
+    BE "But, yeah! If you guys wanna go, it could be a fun time!"
+    show PRG neutral 
+    PRG "I-I'd like to. You might have to explain the characters to me though."
+    BE "Oh, it's easy to understand! Nothing crazy!"
+    "Aida pulled an apple, a bag of crackers, and a bottle of juice from the vending machine."
+    PRG "Okay! I'd love to go, then."
+    BE "You'll love it. It's a cool series, even if you don't play the games that much!"
+    BE "They pretty much have a character for everyone! My favorite is this guy named- GAGH?!"
+    stop music
+    show BE surprised
+    show PRG scared
+    "Honoka had turned and was heading toward the door, and in the process, hadn't seen a chair that had been pushed out in front of her and not pushed back in."
+    "As she'd bumped the chair, it had tipped in front of her, and as Honoka had gone over it, her leg smacked into it and she went down face first."
+    show BE scared
+    "She landed boobs first on the ground, her legs jacked up over the chair, skirt flipped up behind her."
+    "Her coffee landed nearby her, spilling out onto the floor."
+    show BE worried
+    BE "Nhh... oww..."
+    show PRG worried
+    PRG "A-Are you okay?!"
+    "Aida set her food down so quickly, her bottle of juice tipped over, and rolled off the table, thankfully still sealed so all it did was bounce and lay there."
+    "Aida hurried alongside Honoka and, spreading her legs out, then bent down and tried to get her arm under Honoka's shoulder."
+    "I did the same on her other side, going along and pulling her arm over my shoulder."
+    MC "Got her on the other side?"
+    PRG "Yes!"
+    MC "Alright, lets get her up!"
+    "The two of us heaved up hard, Honoka being... much heavier than I had initially expected."
+    "We pulled Honoka up until she was able to pull her feet under herself and get herself standing, then finally let go."
+    show BE sad
+    PRG "A-Are you okay?"
+    BE "Y-Yeah. Think so..."
+    play music bittersweet fadein 2.0
+    BE "Mmnnh... my coffee..."
+    "I bent down and picked up the can, going over and putting it into the recycling, then going to a nearby table and taking some napkins, bending down and blotting up the liquid."
+    BE "K-Kei-chan, you don't-"
+    MC "I've got it, Honoka."
+    "I took a few more napkins and wiped up the remaining coffee, then balled them all up and put them in the trash."
+    "Aida went over to the vending machines again, and scanned down the front, putting some money into it and punching a number in."
+    "She reached in and hurried back over to Honoka, holding a can out."
+    BE "A-Aida... you didn't have to..."
+    PRG "Take it..."
+    BE "... Thanks."
+    "Honoka sighed."
+    BE "Didn't even see it."
+    show PRG unique
+    PRG "I... wouldn't have either."
+    BE "Guess my view in... front of me is a little less than it used to be."
+    BE "Uhm... thanks for cleaning that, Kei-chan."
+    show BE doubt
+    BE "Is there anything on my shirt?"
+    PRG "Mmmn... yeah. A little bit."
+    BE "... Can you get it? I-I don't care if you touch them."
+    "Aida opened her mouth to say something, then nodded."
+    "She reached with one hand and brushed the front of Honoka's boobs, making both Honoka and Aida's own chest shake considerably."
+    PRG "There. I-I think that's as good as we can get it."
+    BE "Alright... um... thanks again."
+    PRG "Y-You're welcome."
+    hide BE with dissolve
+    "Honoka sighed, opening her new coffee can and sipped it, then headed for the door."
+    "Aida watched her go, then turned over to me, and as she did so, seemed to falter for a moment before catching herself."
+    MC "Eat some apple or crackers. I don't want you going down too."
+    "Aida nodded and opened her crackers, taking one out and chewing it."
+    stop music fadeout 2.0
+    hide PRG with dissolve
+    scene black with fade
+    pause .25
+    scene Hallway with fade
+    "I waited by Aida's desk until she was ready, then left the room with her, as Honoka followed behind us."
+    show BE neutral with dissolve
+    show PRG worried with dissolve
+    BE "Yeah... should have studied more yesterday."
+    play music dorm life fadein 2.0
+    MC "Didn't know some of the questions?"
+    BE "Didn't know like half of them. I think I did at least okay though."
+    show PRG neutral
+    PRG "I had a few that were hard for me too."
+    BE "Yeah... tests suck anyways, let alone ones you didn't study for."
+    BE "But yeah. I'm gonna go ice my leg a little. My shin's kinda sore."
+    PRG "From this morning?"
+    BE "Yep. But, I'm good otherwise. I'll see you guys soon!"
+    hide BE with dissolve
+    "Honoka turned and headed down the hallway, a bit more spring in her step than earlier."
+    MC "She seems better."
+    PRG "It... might just be caffeine, Baby."
+    MC "... Yeah, you're very right."
+    MC "Well, what do you wanna do this afternoon?"
+    show PRG surprised
+    PRG "Oh, I... forgot to tell you. I'm sorry. Tozakura-san and I are going to practice in the cooking club kitchen for a little while."
+    show PRG worried
+    PRG "I... asked her if she'd want to today. To take my mind off of things..."
+    MC "Mm... tomorrow?"
+    show PRG unsure
+    PRG "Mhm... it keeps popping up in my head."
+    "I understood, of course. Aida's ultrasound had been stuck in my head like a tick."
+    PRG "I-I'm so sorry I didn't say anything, Baby. I should have."
+    MC "No, no. It's totally fine. No worries."
+    MC "Want me there, or would you rather just hang out with her? You won't upset me either way."
+    show PRG worried
+    PRG "... Could you come?"
+    MC "Of course."
+    "As the rush of students made their way out onto the campus grounds, Aida and I went down the halls toward the cooking club kitchen, glancing out the windows onto the open lawn."
+    MC "You said winter is your favorite season, right?"
+    show PRG neutral
+    PRG "I... yeah. When did I tell you that?"
+    MC "When we went into town together for the first time. Like, right after we started dating."
+    show PRG blush-2
+    PRG "... I can't believe you remembered that. It feels like we've talked about so much."
+    MC "We definitely have. The two of us can be shockingly wordy when we want to be."
+    MC "I bring it up because I'm imagining the island all covered in snow."
+    PRG "It'll be so pretty... all covered in white fluff."
+    MC "Guess you really do like winter then, huh?"
+    show PRG happy
+    PRG "I wasn't lying!"
+    show PRG neutral
+    PRG "But yes, I always loved doing things out in the snow, like making snow forts with my grandparents when I was little."
+    MC "Snow forts?"
+    PRG "Mhm. You push a bunch of snow into one big pile. Then, you let it sit for a long time. A week or two is best."
+    PRG "After that, especially if some of the snow is wet and soppy, it gets really solid and dense. So, you take a gardening shovel or something easy to scoop with, and start hollowing out the pile."
+    MC "Wouldn't it fall in on you?"
+    PRG "Not if it's heavy enough. If it's really light and fluffy, then yes. But, if it's dense, it will stay solid."
+    PRG "So, you dig out a little, and leave some snow in the middle to support it, and you make a little hole inside just big enough to fit you and whoever else."
+    show PRG unique-happy
+    PRG "I... always liked to pretend that I was building my own little house inside, and I would make little snow piles on the ground and act like it was furniture."
+    MC "That's... super cool actually."
+    MC "Did you ever have one fall on you?"
+    show PRG neutral
+    PRG "Once. But, you purposely dig it so it's not too heavy. Then, if it falls, it's only enough to cover you. Not bury you."
+    MC "Ahh."
+    MC "Well, putting that on the list for this winter, then."
+    show PRG worried
+    PRG "I... don't know how well that will work now, though..."
+    "I saw Aida's eyes flick down to her front. Her now... massive front."
+    MC "Well, we're giving it a shot anyway. I wanna try it with you."
+    show PRG neutral
+    "We came to the kitchen and opened the door."
+    scene Cooking Classroom with fade
+    MC "Guess we're early."
+    PRG "Mhm. It'll give me some time to start getting ready."
+    MC "Sounds good. Need anything from me?"
+    show PRG blush-2
+    PRG "Mmm... no. I... just like having you here."
+    MC "And I surely don't mind hanging out. Better than sitting alone in my dorm."
+    show PRG worried
+    PRG "Isn't Utagashi-san there with you sometimes?"
+    MC "When I'm sleeping, maybe. When I'm up, though, he's hardly ever around."
+    if isEventCleared("RM005"): 
+        MC "We hang out sometimes though. He has like a conspiracy board thing of random crap around the academy."
+        MC "It... not even gonna explain. It won't make sense no matter how I say it."
+    show PRG neutral
+    PRG "Mnn..."
+    MC "What's that look for?"
+    PRG "Maybe... we should spend time at your dorm more."
+    MC "Mmm... well, I wouldn't mind it, but I think yours is more fitting for us hanging out. Private bedroom, bigger bed..."
+    show PRG blush-2
+    "I set my bag down at the side table and went over to Aida's cooking station, putting one hand on the counter and smiling."
+    PRG "... You just like that I have a private bedroom."
+    MC "And? You don't?"
+    PRG "... I do."
+    MC "Well... why would you like that?"
+    PRG "... I-I think you know."
+    MC "Ohh... for when you throw all those wild parties. Got it."
+    show PRG excited
+    PRG "I-I don't have wild parties!"
+    MC "Suuuure! I've heard the music all the way over at my place!"
+    PRG "Y-You act like I wouldn't invite you if I ever did have a party!"
+    show PRG neutral
+    "Aida set a few dishes down on the counter, and put one hand on her hip."
+    MC "That's why you like making snow forts. Partying it up in the chilly weather."
+    show PRG blush-2
+    PRG "I... stop being a butt."
+    MC "Impossible."
+    show PRG neutral
+    "Aida laughed, and turned back to grabbing a few more dishes."
+    PRG "... I hope we have a lot of snow this year."
+    MC "So, I'm guessing you enjoy snow itself, too? Not just the cold weather?"
+    PRG "Yeah. I... snow is just so pretty."
+    PRG "I-I know it can be annoying, but... I love watching it fall in front of the windows. Watching it pile up all over, and cover up the grass."
+    PRG "It has such a... calming, special feeling."
+    MC "Yeah. It really does."
+    show PRG blush-2
+    PRG "And... mmn..."
+    "Aida glanced over at me as I sat back down at the side table, her eyes going back to the dishes as a slight pinkish dusting covered her cheeks."
+    MC "What?"
+    PRG "... Nothing."
+    MC "Oh, come on. You know that doesn't work."
+    MC "Can't bait the hook without reeling in the fish."
+    PRG "..."
+    PRG "So... mmn..."
+    PRG "... P-Promise not to call this... stupid? Or anything?"
+    MC "When have I ever called anything you've said stupid?"
+    PRG "... N-Never. I know."
+    show PRG neutral
+    PRG "This is just... a-a little..."
+    PRG "... So, lots of girls... especially when they're younger, they... start to imagine things that might happen to them when they meet someone that they care about."
+    show PRG blush-2
+    PRG "Cute, little things. Like... sharing a soda together, or... things you see in movies, like kissing in the rain, or slow dancing at night time under the stars."
+    PRG "I... always imagined running through the snow with... whoever I was with, and like... the two of us both being barefoot, so it was really cold."
+    PRG "B-But, it was fun, because we both were being so impulsive and just... g-going with it."
+    PRG "Teasing each other. Throwing snow at each other. Pushing each other into snowbanks..."
+    PRG "Then he... holds me and kisses me. And, takes me inside to warm up..."
+    PRG And... w-well now, I picture... doing that with you, of course."
+    MC "That's so cute."
+    show PRG unique-happy
+    PRG "I-It's embarrassing."
+    MC "Well, I think it's sweet."
+    MC "You thought about that sort of thing a lot?"
+    PRG "W-Well... not all the time."
+    PRG "But, lots of girls think about... who they might end up with. And things like... what their house might look like someday, what their wedding will look like..."
+    show PRG unique
+    pause .75
+    PRG "... How many kids they might have someday."
+    "Aida looked down, one hand going up onto her stomach and pausing."
+    MC "..."
+    MC "Hey..."
+    "I got back up."
+    MC "Just because things didn't... go the way you planned, doesn't mean that it's bad."
+    MC "It led us to where we are now, right?"
+    show PRG worried
+    PRG "..."
+    MC "I know for a fact that I wouldn't change where I'm at now."
+    PRG "... You wouldn't?"
+    MC "No."
+    PRG "... {w}No matter what happens tomorrow?"
+    MC "... No. Not at all."
+    MC "If anything, I feel better knowing for sure. Having that solid understanding. It takes away the uncertainty."
+    PRG "I-I understand that..."
+    PRG "..."
+    "I put my hand on Aida's arm, and pulled in closer, hugging her."
+    "I knew what feelings she held, and what thoughts she had. And I knew saying them wasn't needed."
+    "She knew, as did I."
+    MC "What do you say if, after we do the ultrasound tomorrow, we try to do something fun? Maybe go into town with Honoka, or Sakura, if she's up for it. Could even invite Alice if she'd wanna go."
+    show PRG unique
+    PRG "Okay..."
+    MC "Or, whatever you're feeling up to. It doesn't have to be anything big."
+    PRG "..."
+    MC "Or, we could just stay in at your dorm. Cuddle up under the blankets and watch a movie together."
+    "Aida nodded, her eyes finally breaking from her stomach and looking up at me."
+    show PRG worried
+    MC "How's your lightheadedness, by the way? Feel better after having lunch today?"
+    PRG "A little... I still feel kind of off."
+    PRG "M-Maybe I'm just... tired from thinking about everything."
+    MC "Yeah. Let's just chill out today, and take some time to relax. Do some cooking and have some fun this afternoon."
+    "Aida nodded, and took her bag from the counter, pulling out a notebook and flipping a few pages."
+    PRG "I-I found this recipe the other day when I was looking through one of Takamura-sensei's cookbooks. It's a homemade sauce for chicken wings, plus a method for making them at home and helping to crisp them up nicely."
+    MC "Ooooh. I love wings."
+    MC "Sign me right the hell up."
+    show PRG neutral
+    "Aida smiled, and went to the fridge, taking out a large pack of chicken wings and drumsticks, and set it onto the counter."
+    PRG "I'm going to start, then when Tozakura-san gets here, she can start on the sauce. Since the wings need time to cook first."
+    MC "So, what type are you going for, exactly?"
+    PRG "Type?"
+    MC "Yeah, like soy sauce coated wings, barbeque, maybe something crazy spicy?"
+    PRG "W-Well, not anything like... really spicy. Aside from me not liking it, I don't think I should be eating anything that spicy right now."
+    PRG "The sauce I found online was a hot sauce blend with honey and butter. You mix them together, and once the wings are done, broil the wings so the sauce bakes into them a little, then toss them again."
+    MC "I..."
+    "I smacked my lips once, then cleared my throat."
+    MC "Yep, my mouth is watering. Like, you actually made my mouth start saliva-ing."
+    "I got up from my chair and went over to her as she started ripping open the pack of wings."
+    MC "Can you show me how this is done?"
+    PRG "I... okay."
+    PRG "So, first, you're supposed to take the wings and drumsticks out and dry them with some paper towel."
+    MC "Alright... why?"
+    PRG "It gets the skin more dried out, so it gets crispy."
+    MC "Mm. I'm on board."
+    "I tugged a piece of paper towel off of a nearby roll and folded it over. Aida put all of the wings onto a large plate."
+    MC "So, you want me to dry?"
+    show PRG blush-2
+    PRG "... I-If you want to."
+    "I took one of the drumsticks and put it into the paper towel, then started patting it down and turning it in the towel."
+    MC "Is there a level of dryness to aim for?"
+    show PRG neutral
+    PRG "Um... I don't think so. Just so they're as dry as possible."
+    MC "'Kay."
+    "I set the drumstick down and took a wing, doing the same thing, and making my way along the pack of chicken."
+    "Beside me, Aida had a large mixing bowl out, and was dumping some seasonings into a smaller bowl beside it, as the kitchen was soon filled with the smell of pepper, paprika, garlic, and a slight hint of onion."
+    MC "You don't want to just mix them right in the bowl?"
+    PRG "Not for these."
+    PRG "You're supposed to put the wings into the bowl, then add some baking powder on top and toss that onto the wings."
+    MC "Why? Baking powder doesn't really taste like anything, does it?"
+    PRG "It's supposed to react with the chicken skin somehow, and make it even more crispy."
+    MC "Not gonna argue with that. I do love some good, crispy chicken."
+    "Aida went across the room again and came back over with another pack of chicken wings, opening it up."
+    PRG "I-I can dry these if you want to be done."
+    MC "Nah. I'm helping."
+    "I grabbed a new paper towel and started on the next pack as Aida finished with her seasonings and glanced over at me, watching me dry the wings off."
+    "She stepped back for a moment as behind me, I heard her press a few buttons on the oven."
+    "Aida leaned over, and watched as I put the last wing into the bowl, rubbing my head with my arm to try and brush some of the hair out of my eye."
+    PRG "Okay. Now, the powder..."
+    "She dumped two large spoons of powder onto the wings, and taking the large bowl, gently tossed the wings a little."
+    "Though, her tossing was a bit... interrupted. Each toss, Aida's arms bounced against her boobs, the bowl jiggling in her arms as the shockwave reverberated through her grip."
+    MC "Here. I can toss them for you."
+    PRG "I-I can do it, Baby."
+    "I watched Aida throw a few more tosses, the powder staying in the bowl easier than I would have imagined."
+    PRG "Okay. Now we can add the seasoning."
+    "Aida set the bowl down and dumped the second, smaller bowl into the bigger one."
+    "The smell was smoky and heavy, like a mix of savory vegetables and a well worn campfire."
+    PRG "Could you put your hand in and mix them together a little? Since you already have chicken hands?"
+    MC "... Chicken hands?"
+    PRG "You already touched the chicken, so you'll need to wash them anyway. Chicken hands."
+    PRG "T-That's what my grandma always called that."
+    MC "Then, I shall use my chicken hands for the utmost good, and not evil."
+    "I dug my right hand in and spun the wings around, giving them a little flip in the bowl to coat both sides."
+    "A tiny bit of seasoning shot out of one side of the bowl and onto the counter, dusting a decent area."
+    MC "Ach, sorry. Not used to this."
+    show PRG happy
+    PRG "It's okay! Part of cooking is making a mess sometimes!"
+    show PRG neutral
+    "I dug my hand in further and scrapped the bottom."
+    MC "That good?"
+    PRG "Mmn... can you scrape the side of the bowl a little? Then bring that onto the wings too? And, bring the left side over into the right a little more? There's more paprika on the left side."
+    MC "Like... this?"
+    show PRG worried
+    PRG "No, try to kind of flick them over. Not bringing the entire section over, but just the top."
+    "I tried to follow what she said, and brought a few wings over from one side to the other."
+    PRG "Um... here."
+    "Aida put her left hand into the bowl, and instead of doing it herself, held my hand, and brought it over the lefthand side of the bowl, gripping a few of the wings, and shoveled them over to the other side."
+    show PRG neutral
+    PRG "Don't be afraid to move them kind of harshly. They won't get damaged."
+    "Aida brought mine and her hand down into the bowl further, using our hands to sort of spin the wings around in the seasoning."
+    "Her left breast was pressed right into my arm, Aida looking over the huge boob to see into the bowl."
+    MC "That good? I think they're all coated."
+    PRG "I-I think so too! The oven should be ready, too."
+    MC "It's hot enough to cook chicken already?"
+    PRG "Not fully."
+    PRG "With these, you're supposed to let them sit in the fridge to dry out further."
+    PRG "Since we don't have time for that, I put the oven at a lower temperature to pull the moisture out a little, then we'll turn the heat up and take them out at the end, then add them back in when it's really hot."
+    MC "Wow. Alright."
+    "Aida went and washed her hands at the sink first."
+    show PRG worried
+    "As she had when she'd first started working with Kanami, Aida leaned forward, pushing her belly and boobs out of the way so she could reach the sink easier."
+    "Though... Aida's stance had changed."
+    "She was standing with her legs about as far apart as she could get them, her skirt stretched {i}tight{/i} around her hips and thighs."
+    "Her hips were pushed back, her back outright arched to give her more reach forward."
+    "Her belly hung down between her legs like a pendulum, round and full."
+    "It pressed into her legs, wide as they were, and as she washed, her belly jiggled back and forth slightly from her scrubbing motion, bobbing from side to side like a gelatin desert in an earthquake."
+    "As she shut the water off, she dried her hands, then awkwardly stood back up into a normal stance, glancing back as I quickly averted my eyes."
+    PRG "... I-I know it looks kind of funny, but... I-I can't reach otherwise."
+    MC "I never said it was funny."
+    show PRG blush-2
+    PRG "... I know you didn't."
+    "Aida came back over to me with a large oven tray, lined with foil, as I started laying the wings onto them."
+    "She observed carefully, correcting gently here and there if I put some of the wings too close together."
+    show PRG neutral
+    "As I finished, she took the tray and, clearly being very careful, opened the oven and slid the wings into the oven with one hand, shutting it and setting a timer."
+    MC "How long should this take?"
+    PRG "A little while. 45 minutes... maybe a little longer."
+    MC "Oh, uh... alright. That's a good chunk."
+    show PRG worried
+    PRG "And then we have to cook them after. So, another... half an hour."
+    MC "Mnn... alright. Well, what should we do for now?"
+    PRG "Um... hm."
+    PRG "Well, I can do some of the dishes, so we don't have to do them all at the end."
+    "Aida slowly waddled over to the sink and ran the water, filling up one half of the sink and adding some soap, then put a few dishes under the water on the other side to rinse off first."
+    "As she shut off the water, Aida reached over and grabbed the large mixing bowl, adding it to the water as I came over and washed my hands off, then dried them on a towel."
+    "{i}Rrrrrrrhhhh...{/i}"
+    show PRG unsure
+    "Stepping back, I stood near one of the counters, watching Aida dunk the bowl into the soapy water and start to scrub awkwardly over her chest, her stance taking on that same split look once more."
+    MC "Is... Tozakura-san coming soon, then?"
+    show PRG worried
+    PRG "I-I'm not sure. She must have gotten held up."
+    MC "Hmmn."
+    "I turned and looked over at the oven, watching the timer tick down."
+    "I'd had wings before, of course. But, of all the times I'd had them, it had never taken over an hour to get them."
+    MC "Is there anything I can do? I can dry or put stuff away if you need me to."
+    show PRG neutral
+    PRG "Could you put the seasonings back in the cabinet? They should be marked where they need to go."
+    hide PRG with dissolve
+    "I took all of the seasonings and spices in an armful and brought them to the large cabinet, opening it and pausing."
+    MCT "I had no idea this many spices even existed in the world."
+    MCT "What the hell is... berbere?"
+    "I made sure all of the bottles were comfortably in their spots, then shut the doors and headed back over as Aida shut the water off, and dried her hands."
+    show PRG worried with dissolve
+    "She put one hand off to her side and held the counter a little, looking down at the oven door."
+    PRG "I think... next time, I may try to dry them beforehand."
+    MC "I... can kind of see why. This is gonna take awhile."
+    MC "You haven't made these before, right?"
+    PRG "No. I... with Sakura not in the club anymore, I've been wanting to try making more meat-based dishes, since that was usually her specialty. And, she talked about her dad making chicken wings sometimes."
+    MC "Mmm, right."
+    MC "Well, I think it's nice to try branching out a little."
+    show PRG unique
+    PRG "I just wish they didn't take so long..."
+    "Aida looked at the timer, then at the clock on the wall."
+    show PRG worried
+    "Somewhere, from nearby, I made out a very soft, almost entirely inaudible buzzing sound. Like the sound some lights make when they're on for awhile."
+    "I moved over to the table a little, and heard the sound again."
+    "Gently, I rested my hand on Aida's bag, and felt a gentle vibration through it."
+    MC "Think your phone is going, Hun."
+    PRG "C-Can you get it?"
+    "I dug my hand into Aida's bag and pulled her phone out, bringing it over and handing it to her, as she glanced at it."
+    show PRG unsure
+    PRG "Oh..."
+    PRG "... Tozakura-san isn't coming."
+    MC "Huh? Why?"
+    show PRG worried
+    PRG "She had an... issue with her wardrobe."
+    MC "... Oh."
+    MC "Well... I'll be your fill-in cooking partner for the day."
+    MC "What do you need me to do?"
+    PRG "Nothing, for now... we just need to wait on the wings."
+    MC "Well, let's find something else to do for now. Maybe we can make a side to go with the wings?"
+    "I went to the fridge and peered inside... and quickly realized that I was not a chef, and had no idea how to just 'whip up' a side."
+    MC "Hmmm..."
+    MC "... Maybe we can slice some vegetables up or something?"
+    show PRG unique
+    PRG "I... I-I don't really want to make anything else right now, Baby."
+    PRG "I kind of just want to wait..."
+    MC "A-Alright."
+    "I shut the fridge door and turned back."
+    show PRG worried
+    "Aida was leaned against the counter where the two countertops made a corner, her hip in the corner space as she sighed, looking at the timer again."
+    "One hand was on the counter, her palm supporting her, the other one on her stomach."
+    MC "Want to sit down at least? Doesn't pay to just stand around for this whole time."
+    PRG "Y... Yeah. You're right..."
+    "Aida stood up straight and came over toward the table, pulling out one of the chairs and sitting heavily into it, resting one arm on the table and sighing deeply."
+    "I sat beside her and took my phone out, as Aida opened her bag and dug her hand into it."
+    MC "You know... I really hope we don't have any more tests for a little while. Tashi-sensei's are always so, like, crazy specific."
+    PRG "Mhm... I hope so too."
+    PRG "I-I feel like I did okay, though."
+    MC "I hope I did. There's so many topics and dates being thrown around, it's so easy to cross the wires along the way."
+    show PRG unsure
+    "Aida nodded, putting one hand on her belly and breathing a little."
+    MC "Are... uh..."
+    if getFlag("PRG044_c1_1"):
+        MC "You okay, Baby?"
+    if getFlag("PRG044_c1_2"):
+        MC "You okay, Babe?"
+    if getFlag("PRG044_c1_3"):
+        MC "You okay, Sweetie?"
+    show PRG worried
+    PRG "I'm... I'm fine. Why?"
+    stop music fadeout 2.0
+    MC "Just... I don't know. You look a little out of it."
+    "Aida was glancing from the oven back to me, then over again every so often."
+    "As she looked back over at me, and rested her hand on her belly, I could see her hand shaking back and forth, trembling, as if she was shivering."
+    MC "Honey, you're shaking-"
+    show PRG unsure
+    PRG "I-I'm okay..."
+    PRG "Just-"
+    "{i}RRRRRRRRGHH!{/i}"
+    "I outright gasped. Out loud."
+    if getFlag("PRG044_c1_1"):
+        MC "Baby, you're hungry, aren't you?"
+    if getFlag("PRG044_c1_2"):
+        MC "Babe, you're hungry, aren't you?"
+    if getFlag("PRG044_c1_3"):
+        MC "Sweetie, you're hungry, aren't you?"
+    PRG "I-I'll be okay. I can wait till the wings are done..."
+    "I stood up quickly."
+    show PRG scared
+    MC "Screw that. I'm going to the cafeteria and getting you something."
+    PRG "B-Baby, I'm fine. I... I-It's only a little. I... I can wait."
+    "Aida grabbed my arm, and... I could feel the slight shake in her grip. And the slight dampness to her palms."
+    show PRG worried
+    MC "No. I'm going. What do you want from-"
+    "I was about to say cafeteria, then paused."
+    "I hurried over to the fridge near Aida's station and opened it, yanking open one of the drawers near the bottom and pulling two apples out."
+    "I came back over, handing one to Aida and setting the other on the table."
+    MC "Eat up."
+    "Aida turned to me, about to say something, then looked down as her stomach rumbled once more."
+    play music PRG 1 fadein 2.0
+    "She put her free hand on it, looking down with a worried look on her face."
+    "She brought the apple to her mouth and bit into it hard, shutting her eyes and tearing a piece of apple off, chewing it quickly."
+    "A few flecks of juice dribbled down her chin as she chewed, then bit in again, pulling another big piece off."
+    MC "There's another one here for you. And there's more in the fridge."
+    PRG "I-I donh wanna eat all the applesh..."
+    MC "Alright. I saw some eggs in there too. I'll fry a few quick."
+    PRG "B-Baby, this is the club's food..."
+    MC "So?"
+    MC "What does it matter if it's used in a cake or fried up by itself?"
+    MC "Look, if Takamura-sensei has any beef with it, I'll talk to her and explain."
+    "I turned around and went back to where I had seen Aida take pans out in the past and pulled a frying pan out, then went to the fridge and pulled out a carton of eggs."
+    "Going to the stove, I saw that the timer was near time to pull the wings out, but I put the pan down anyway and turned the burner on, setting the eggs beside it."
+    MC "How many would you like?"
+    PRG "B-Baby, please-"
+    MC "How many?"
+    show PRG unique
+    PRG "... M-Maybe... six?"
+    hide PRG with dissolve
+    scene black with fade
+    pause .25
+    scene Cooking Classroom with fade
+    show PRG worried with dissolve
+    MC "Alright... it's about ten minutes until they're done."
+    "I walked back over to where Aida was sitting at the table, a plate in front of her."
+    "Both apples were reduced to cores, and sat on her now empty plate, where her six scrambled eggs had been."
+    MC "That a little better?"
+    show PRG neutral
+    PRG "Mhm... I-I'm starting to feel a little better."
+    "Aida put one hand on the table and was about to pull herself up before I came over and put my hand on her side."
+    MC "You stay for a bit. Let the food hit your stomach a little more. I can start on the sauce if you tell me what to do."
+    PRG "I-I feel okay, Keisuke. I-I'll be fine."
+    MC "Hey..."
+    "I leaned down, holding her head against me and rubbing her hair."
+    MC "Let me take care of you..."
+    show PRG blush-2
+    "Aida sighed softly into me, and let me rub her hair."
+    PRG "Okay... get a pot out and put it on the stove. Add in some honey. However much you like."
+    MC "Got it."
+    "Following her instructions, I was soon adding honey to the pot."
+    show PRG neutral
+    PRG "Turn the burner up to medium heat. It'll start to get kind of runny, then bubble a little."
+    PRG "While that's heating, get some butter out and cut a quarter of a stick off, then add that quarter stick into the pot once the honey starts to make bigger bubbles."
+    "I got the butter and sliced it as Aida had told me to, then added it in, watching it melt quickly."
+    show PRG scared
+    MC "There's something satisfying about watching butter-"
+    PRG "B-Baby! You weren't supposed to add it yet! Is the honey bubbling up a lot?"
+    MC "Uhh... not yet. Woops."
+    show PRG worried
+    PRG "I-It's okay. There should be a bottle of hot sauce in the spice cabinet. It's a glass bottle with a red label, if you see it."
+    "I hurried over and found it quickly, then brought it back by the pot."
+    show PRG neutral
+    PRG "Add enough sauce that it covers the bottom of the pot, then start stirring."
+    PRG "Since we let the honey heat up first, it should mix in easier."
+    "I started mixing with a wooden spoon, until everything was melted."
+    MC "Alright. Take it off the heat then?"
+    PRG "No. Leave it on and keep stirring it here and there. It should start to turn from a red color to a more rusty brown shade."
+    MC "Okay. Still red then."
+    PRG "It'll need some time."
+    MC "Got it. Now what?"
+    PRG "Let it simmer. It should be ready when the wings are done."
+    MC "Well, got about five minutes on those."
+    PRG "Okay..."
+    MC "Uhh... should the sauce be boiling?"
+    show PRG worried
+    PRG "Not... boiling. Are there a lot of bubbles?"
+    MC "There's only a few every so often."
+    show PRG neutral
+    PRG "Oh, that's simmering. That's okay. That's what we want to happen."
+    MC "Huh. It can be hard to tell, I guess."
+    PRG "It can be, yes. And it depends on what you're making, too."
+    "I glanced into the pot, then heard a loud creak."
+    "Aida got to her feet and waddled toward me, as I came forward and took her hand."
+    PRG "I'm okay, Baby... I promise."
+    MC "I don't want you to fall... maybe you should bring a chair over?"
+    PRG "Baby... I'm okay. I promise."
+    PRG "I'm still hungry, but I'm not going to fall over."
+    PRG "I promise."
+    MC "... Alright."
+    "Aida looked into the pot and stirred it lightly with the spoon."
+    PRG "Good job. It looks good."
+    MC "Really?"
+    PRG "Mhm. I would have still waited on the honey to heat a little more, but it should be okay."
+    "Aida glanced at the time, then set some oven pads onto the counter, setting two oven mitts by the stove."
+    PRG "Have you ever used the broiler on an oven before?"
+    MC "Uhh... not sure. Why?"
+    PRG "It's kind of intense, just so you know."
+    PRG "The broiler is done through the top of the oven. The top heating coils."
+    PRG "The oven gets really, really hot, and it will heat whatever sauce you add to something into the food. It's good for adding flavor to meats."
+    MC "Cool. I'm excited to try it."
+    PRG "Once the wings are done, we're going to take them out then add some sauce on top of them, then put them in to broil."
+    show PRG worried
+    PRG "When we do... can you handle putting them in and taking them out?"
+    MC "Of course."
+    show PRG neutral
+    PRG "O-Okay... thank you, Baby."
+    PRG "... I-I just don't want to risk accidentally bumping anything with my belly."
+    show PRG blush-2
+    "I smiled, and gently patted her belly on the front."
+    MC "Protect the belly."
+    PRG "..."
+    "Once the timer hit, I took the oven mitts and pulled the tray out, setting it on the pads."
+    MC "Ooh... these smell fantastic."
+    show PRG neutral
+    PRG "Just wait."
+    "Aida came alongside me with the pot and a small brush, dabbing it into the sauce and spreading a bit across each wing."
+    PRG "I turned the broiler on. I'm going to do another layer, then you can put them back in."
+    PRG "Put them on the topmost rack, if you can."
+    MC "Sounds good."
+    "I watched Aida add more, then took the tray and set it back into the oven."
+    MC "How long do we wait?"
+    PRG "Only a minute. Maybe a little more."
+    PRG "Watch through the front of the oven, and pull them out after the sauce has been bubbling on top for maybe... ten seconds?"
+    MC "This is specific..."
+    "I crouched in front of the oven and watched through the window, feeling the heat radiating off of the door."
+    MC "Okay. They're bubbling..."
+    "I did a ten count in my head, getting my mitts back on."
+    MC "Here we go!"
+    "I pulled the door open, and was immediately blasted with heat right in the face, as I reached in and pulled the wings out, now sizzling with sauce."
+    MC "God... these look insane."
+    "I set the tray down, as Aida came over with a pair of tongs and one by one, picked each wing up and put it into a large bowl again."
+    "She dumped the sauce on top, and took the bowl in hand, holding it with both of her hands over the top of her chest as she glanced down, seeing how both of her arms were on top of her boobs, as if they were massive, round armrests."
+    show PRG worried
+    PRG "... Would... you be able to toss them?"
+    MC "You want me to?"
+    show PRG neutral
+    PRG "Mm... y-yes."
+    PRG "I... I don't want to accidentally get sauce all over."
+    "I took the bowl from her and held it, glancing into it."    
+    MC "So, just kinda... flip them?"
+    PRG "Not too hard..."
+    "I nodded, looking back in, and gave the bowl a small flick, sending a few wings up a little and through the sauce."
+    "I did this a few more times, then let the sauce soak in just a little."
+    MC "Now plates?"
+    "Aida brought two over as I turned the bowl onto one, letting about half out onto it, then put more onto the next one."
+    MC "There."
+    show PRG happy
+    "Aida looked down at the plates and smiled."
+    PRG "You did so good!"
+    MC "I did?"
+    PRG "Yes! Better than my first time in the kitchen here!"
+    MC "Well, damn. Maybe I should try my hand at the cooking club."
+    MC "Nah. I like watching you more."
+    show PRG blush-2
+    MC "Now. Let's try our wings together."
+    "I took a flat wing as Aida picked up a drumstick."
+    MC "Bite?"
+    show PRG neutral
+    "Aida nodded, and brought it to her mouth."
+    MC "Mmnhh... mmn..."
+    MC "Oh my God..."
+    show PRG excited
+    PRG "Mmmnn!"
+    PRG "They're so good!"
+    show PRG neutral
+    PRG "A-A little more spicy then I would normally have, but... I still love them."
+    "Aida took a larger bite of her drumstick, chewing slowly as I smirked."
+    MC "Messy eater~"
+    show PRG worried
+    PRG "Huh?"
+    MC "You have sauce on your cheek."
+    show PRG excited
+    PRG "T-They're wings! They're always messy to eat!"
+    MC "Well, this simply won't do."
+    show PRG blush-2
+    "I leaned in, and kissed Aida's cheek softly, right where the sauce had been."
+    MC "Mmh... perfect."
+    "Aida glanced up at me, then dabbed one finger against her wing, and tapped it onto her lips."
+    PRG "Oh no~"
+    MC "... Well, we just can't have that, can we?"
+    "I leaned in, and brought my lips into Aida's, tasting the sauce as well as her kiss."
+    "I kept my hands off, however. It wouldn't be good if Aida went home with sauce-covered fingerprints across her shirt."
+    MC "Now... if you're still feeling hungry after finishing yours, you have some of mine, too."
+    show PRG worried
+    PRG "Keisuke-"
+    MC "Shh."
+    MC "I want you feeling satisfied."
+    pause .25
+    show PRG blush-2
+    pause .75
+    PRG "... Then you're gonna have to kiss me more."
+    MC "God, you're hot..."
+    "I leaned in once more, kissing Aida's lips, then pecked her cheek."
+    MC "Sweet like candy..."
+    PRG "And you're... hot like... these wings."
+    show PRG worried
+    PRG "... I-I'm not good with wordplay like you are."
+    MC "Oh, shut it. You're great at it."
+    show PRG neutral
+    "I smiled and took another bite of my wing, glancing down at my plate."
+    "By the end, I'd eaten about half of mine."
+    "The other half had gone to Aida, as well as her own plate."
+    hide PRG with dissolve
+    "I knew that whatever would come... we would tackle it together. We worked best as a team."
+    jump daymenu
+
+
+label PRG069:
     $setTime(TimeEnum.NIGHT)
     scene Auditorium with fade
     centered "{size=+3}{outlinecolor=#00ff00}This marks the current end of Aida's route.{/outlinecolor}{/size}"

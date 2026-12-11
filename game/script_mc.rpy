@@ -3609,6 +3609,17 @@ label MC005_TM:
     Tomoko "... Pick up a paddle, smartass."
     if isEventCleared("BE013"):
         MCT "Glad she didn't come to the arcade the other day and see me absolutely eat it."
+    "Peering a bit away, my eyes lingered on the arcade dance machine... and the large anime styled head mounted on top."
+    MC "Hey, Tomo. It's you."
+    Tomoko "What?"
+    MC "On top of the dance game."
+    Tomoko "What are you-"
+    show Tomoko flustered
+    Tomoko "... {w}Shut up."
+    MC "Oh, come on."
+    Tomoko "Shut it."
+    MC "... Got it."
+    show Tomoko neutral
     "She walked away to one side of the table and took the red paddle for herself, leaving me with the blue one."
     MC "You're on."
     show Tomoko neutral
@@ -24327,7 +24338,7 @@ label MC028:
     show BE surprised-2
     FMG "Who's there?!"
     "A deep, strained... laugh."
-    show BE surprised with vpunch
+    show BE scared with vpunch
     BE "AAAAAAAHH!!"
     show BE at altMove(0.5, -0.3)
     pause .5

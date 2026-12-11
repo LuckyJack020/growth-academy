@@ -1312,131 +1312,455 @@ label BE007:
     $setProgress("BE", "BE008")
     scene Classroom with fade
     play music Schoolday
-    "I had to give credit where credit was due. Despite having such a long tongue, Tashi-sensei seemed to be pretty good at talking without it getting in the way."
-    "It was fairly easy to understand him, and he was more than willing to repeat himself if somebody misheard."
-    "That was really the only thing unusual about class. The lessons weren't that different from what I was used to back at my old school. There was just that ever-prevalent undercurrent that everyone was at this school for a very specific reason."
-    "But, oddly enough, it seemed like it was already starting to fade away, bit by bit. I suspected it wouldn't be long before I wouldn't even think about it. Though, logically once my growth really kicked in, I'd be stewing on that for quite a while."
-    show BE neutral at center with dissolve
-    BE "Hey there Kei-chan."
-    "Meanwhile, there was someone who wouldn't be having that problem. Mainly because her growth was obvious, especially to her, but also because I didn't see Honoka as the type of person who ever had real \"problems\"."
-    MC "Hi Honoka."
-    "I turned to face Honoka, and then tilted my head up to actually look at her face. As appealing as an eyeful of breasts was, it wasn't the most polite way to look at a childhood friend."
-    MC "How's it going?"
-    BE "Not bad, just, you know. Class. Never the most interesting part of the day, yet it takes up most of it."
-    MC "Maybe, but what can you do? Can't really do anything without having a decent education. At least you have a club you can go to later to kill some time and have more fun. I should really look into that, soon."
-    show BE happy
-    BE "Yeah, it's pretty fun. Would be a lot more fun if you were there, though."
-    MC "I'll definitely think about it. Would be great to have more opportunities to hang out with you."
-    BE "Well, you've got one right now. Want to go grab lunch and sit together?"
-    MC "Sure. I could do that. Didn't have any other plans."
-    show BE neutral
-    BE "I mean if you had reservations at some other cafeteria, I would understand."
-    MC "No no, only the finest school lunch will do for me. Let's go."
-    "I stood up from my desk and followed Honoka down to the cafeteria, spending the walk deciding on what I would get that day. Yesterday I had seen they had some pretty good-looking soba noodles, so that might be a good choice."
-    scene Cafeteria with fade
-    "Once we got to the cafeteria, we both stopped right inside the entranceway, peering at the tables to look for a good spot."
-    show BE neutral at center with dissolve
-    MC "See any open seats?"
-    BE "Yeah, right there."
-    "Honoka pointed out two seat opposite of each other."
-    MC "Cool. All right, let's grab our food and hope they're still there when we get back."
-    "It wasn't like the seats were packed to the brim like a baseball stadium, but my head was still remembering moments from my last school where all the good seats would be taken in the first three minutes of the lunch bell ringing."
-    "Honoka and I walked to the lunch line and grabbed our food, and got back to our seats after a few minutes, leaving us plenty of time to chat."
-    MC "So."
-    BE "Ba."
-    MC "Wait, what?"
-    show BE happy
-    BE "Soba. How are the soba noodles?"
-    MC "Oh! Heh, pretty good actually. What did you get?"
-    show BE neutral
-    BE "Just some fried chicken and rice. Tasty stuff, they've got some good chefs back there."
-    MC "Well I sure hope so. I would think that since everyone here is going to be doing some big growing, they'd need to know how to feed some big students."
-    show BE happy
-    BE "Makes me think of how many times my mom would throw out that phrase \"Eat, you're a growing girl!\" She didn't know how right she was."
-    MC "And you're not even the biggest."
-    "Honoka and I both turned our gazes to look over at Alice, who, despite evidence to the contrary, didn't appear to have that much food on her plate."
-    show BE neutral
-    BE "I wonder... I haven't asked her yet. But, I wonder what is actually going to grow on her."
-    MC "What do you mean?"
-    BE "Like, you're going to get longer hair, I'm going to get bigger boobs. Is Alice just going to get a bigger stomach, or is it an all-over deal?"
-    menu:
-        "I actually know the answer to that." if checkAffection("WG", ">=", 3):
-            jump BE007_c1
-        "I'm not really sure.":
-            jump BE007_c2
-        "Maybe it's just hidden under all that weight.":
-            jump BE007_c3
-
-label BE007_c1:
-    MC "I actually know the answer to that."
-    show BE surprised
-    play music WG
-    BE "Oh?"
-    MC "Yeah, I've talked to Alice a couple of times. I don't want to give out too much if she hasn't said anything herself, but, it's more the second option."
-    MC "She's not going to end up with a big gut. I mean, well, that'll be part of it naturally, but it's not the focus."
-    MC "She's basically going to get extremely overweight. Thankfully she's not going to end up with the negative effects of that."
-    show BE happy
-    BE "Oh, well that's good. Nothing fun about heart disease."
-    MC "No, definitely not."
-    show BE aroused
-    BE "So, you've chatted Alice up a couple of times then? I didn't know you were into big girls, Kei-chan. Not \"that\" kind of big, anyway."
-    MC "Huh? Oh, heh, Honoka. It wasn't like that. I was just being nice. She may have come off as a little pompous when we first met her, but she didn't seem \"mean\", exactly. I figured it wouldn't hurt to get to know her better."
-    show BE neutral
-    BE "Of course. I should have known. That's just like you, Kei-chan. But, be careful, or you're going to end up being responsible."
-    MC "Responsible for what?"
-    show BE happy
-    BE "My weight of course! Stick around with Alice too much and I might be compelled to put on some kilos to keep your attention on me."
     play music Schoolday
-    jump BE007_after
-
-label BE007_c2:
-    MC "I'm not really sure. I don't think it would be good to go right up and ask her about it, but, I would think it's probably something to do with fat cells in the body. So, maybe it's going to be like she is now, just scaled up."
-    show BE neutral
-    BE "I guess that makes sense. Do fat cells get bigger or do they just multiply? Wait, I guess if it's a cell it can't really be a different size, can it?"
-    MC "That's... a question for someone smarter than me. All I know is, it's got to be something with her body."
-    MC "She's definitely got a good appetite, but it doesn't seem like she's eating anything too bad. It's not like her tray is loaded up with pizza and snack cakes."
-    show BE happy
-    BE "Oh, why did you have to bring up snack cakes? Now you've got me thinking of them. This is all your fault. Now what am I going to do?"
-    jump BE007_after
-
-label BE007_c3:
-    MC "Maybe it's just hidden under all that weight."
-    $setAffection("BE", -1)
-    show BE sad
-    BE "Uh, what do you mean?"
-    MC "Maybe her being fat isn't actually related to her growth, it's just coincidental that she eats so much."
-    show BE neutral
-    BE "..."
-    MC "What?"
+    "Another day of class. If someone had told me after that first day where Tashi-sensei pulled out his tongue that I'd start to get used to this place, I would have called them crazy, {w}but here I was starting to settle into things after a couple of weeks."
+    show BE neutral with dissolve
+    "Maybe getting to connect again with an old childhood friend had helped things feel more normal..."
+    show HR neutral with dissolve
+    "Or at least a little {i}less{/i} weird."
+    HR "A key transition taking place in the Yayoi period was the rise of trade and the emergence of a hierarchical society in Japan."
+    "And honestly, I had to give credit where credit was due. Despite having such a long tongue, Tashi-sensei seemed to be pretty good at talking without letting it get in the way."
+    "It was surprisingly easy to understand him, and he was more than willing to repeat himself if somebody misheard."
+    "That was really the only thing unusual about class. The lessons weren't that different from what I was used to back at my old school. There was just that ever-prevalent undercurrent that everyone was at this school for a very specific reason."
+    "Even if we weren't really sure what exactly those reasons were for everyone else... but it sounded like we'd eventually learn in time."
+    "But, oddly enough, it seemed like that was already starting to fade away, bit by bit. I suspected it wouldn't be long before I wouldn't even think about it."
+    "Then again, having looked in the mirror this morning, I did think I could stand to get a hair cut again."
+    HR "Alright, that seems like a good place to stop since class is almost over. No new homework this time."
+    show BE smug
+    BE "YES!"
+    HR "Instead, just be sure to study for the quiz tomorrow."
     show BE angry
-    BE "That's kind of mean, Kei-chan. Alice is pretty abrasive but, if there really wasn't a biological reason for her being heavy then it would be something to be concerned about, not something to joke about."
-    MC "Oh. Wow, yeah, I guess you're right, Honoka. Sorry. I was just joking around."
-    BE "I know, but, well, I wouldn't like it if I heard you were making jokes about my boobs behind my back. When it's you and me and I bring it up that's one thing, but, talking behind someone's back just isn't cool."
-    MC "Right, right. Won't happen again."
-    show BE neutral
-    BE "Good. Phew. Got me a bit riled up now. I think you need to do something to make it up to me."
-    MC "Oh boy, like what?"
+    BE "Boo!"
+    play sound Bell
+    hide HR with dissolve
     show BE happy
-    BE "Like, buying me a snack. Or several snacks."
-    jump BE007_after
+    "With the sound of the bell, changing out the class period, Honoka wasted no time coming over to my desk."
+    BE "You were almost late to class today, Kei-chan."
+    MC "What can I say? The siren song of my sleeping pillow calls to me."
+    show BE wink
+    BE "That's a really long way of saying you're just lazy, Kei-chan."
+    MC "I prefer the term, \"sleep enjoyer\" thank you very much."
+    show AE neutral with dissolve
+    surprised-2
+    AE "Inoue-san, both you and Hotsure-san have similar records of tardiness."
+    show BE embarrassed
+    BE "Shhh... Kei-chan doesn't know that."
+    AE "It's a rather alarming trend considering how early in the year it is. Try to plan ahead to be more punctual, please."
+    show BE embarrassed-2
+    BE "For sure, Matsumoto-san!"
+    "Honoka's eager to please response caught me a bit off guard until I noticed she kept her fingers crossed behind her."
+    MCT "Hehe, figures."
+    hide AE with dissolve
+    MC "Sounds like I'm not the only one trying to catch a few extra Z's."
+    show BE flustered
+    BE "You weren't supposed to hear that."
+    show BE smug
+    MC "Fine, I guess I'll unhear it."
+    BE "That's better."
+    MC "So? How's things?" 
+    show BE sad
+    BE "Did you unhear everything else too? {w}We got a quiz next class from Tashi-sensei."
+    BE "So, not good."
+    MC "True. Not looking forward to that."
+    MC "Well, besides that, how's soccer club going then?"
+    show BE shrug
+    BE "Eh, it's going."
+    MC "That's it? \"Just going\"?"
+    show BE neutral
+    BE "I mean, don't get me wrong, it's fun. I like being part of a team but... {w}I don't know. It's not quite the same when I played in school."
+    show BE embarrassed
+    BE "Honestly, it's harder than I remember."
+    MC "Like a higher level of competition? I thought you liked a good challenge though?"
+    show BE sad
+    BE "That's just it, it's not. We're not exactly a group of allstars. Well, most of us anyway. Honestly, I think I've just gotten a lot worse."
+    MC "Maybe there's been some..." 
+    show cg BE001 with dissolve
+    extend "{i}extra{/i} difficulties that weren't there before?"
+    "With my gaze zeroing in on her chest, Honoka knew exactly what I was alluding to."
+    hide cg with dissolve
+    show BE angry
+    BE "Oh, come on, they aren't so big they're like an obstacle or something."
+    MC "Are you sure about that?"
+    show BE shrug
+    BE "Yeah, yeah, Kei-chan. Take a good look. I know these are relatively new to you, but I've had them for a while and I don't think it's that."
+    show BE neutral
+    MC "Alright, I'll take your word for it."
+    MC "So if not that, then what do you think it is?"
+    show BE confused
+    BE "I don't know. Maybe I need to be doing some extra training to get back the pizzazz I remember I had before?"
+    show FMG neutral with dissolve
+    show BE happy
+    FMG "Did someone say \"training\"?"
+    MC "Hey, Mizutani-san."
+    BE "I guess you're ear's perked up, huh?"
+    if getFlag("FMG_workout") and isEventCleared("FMG004"):
+        "Having worked out with Akira before, I could definitely attest to how seriously she took her training. If anyone could help give Honoka a leg up in her conditioning for soccer, it'd be her."
+    else: 
+        "Truth be told, I didn't know Akira too well, it was still early in the year after all. But from what I gathered from the things I heard her talk about, not to mention her toned physique, she was definitely a gym rat— in the best sense of that term."
+    show FMG upbeat
+    FMG "Sounds like you want to get an edge over the competition."
+    show FMG neutral
+    show BE shrug
+    BE "Eh, something like that. More so I'd just like to enjoy playing soccer more, and being just a little bit better than I am now I think could make a major difference."
+    show BE neutral
+    show FMG neutral
+    FMG "Well, I don't know too much about soccer, but I don't think there's any sport where a bit more strength and some extra endurance can't make a big difference."
+    FMG "Why don't you join me in the gym sometime?"
 
-label BE007_after:
-    MC "You're just looking for an excuse to eat those cream-cakes until you get sick again like you did in second grade."
-    show BE sad at center, Transform(xzoom=-1)
-    BE "Oh, man, those things were good. But now I can't look at them without getting queasy."
-    MC "You know they make chocolate cream-filled ones, now."
-    show BE happy at center, Transform(xzoom=1)
-    BE "They do?! Oh my god I want ninety."
-    MC "What happened to looking at them and feeling queasy?"
-    BE "Yes, but that was before you mentioned chocolate, and chocolate overrides every other human emotion. Fear, disgust, anger. All fall to chocolate."
-    MC "So, you're saying that when White Day rolls around, all you need is some of those cakes and you'll be good to go."
-    show BE neutral
-    BE "It doesn't even need to be White Day really."
-    MC "So, if I were to point out that they had some of those chocolate cream-filled cakes in the vending machine over there, and went to get two, you'd like one?"
+    if getFlag("FMG_workout") and isEventCleared("FMG004"):
+        MCT "{i}Ooft!{/i} {w}I don't know if Honoka knows what she's in for with that offer... but I'm not even gonna try to warn her."
+        MCT "I mean, it's not like she'd listen to me anyway— she's going to have to learn that for herself."
+    else: 
+        "Not that I doubted Honoka's enthusiasm about trying to improve, but I was more than a bit skeptical of Akira's offer to Honoka just by comparing the difference in build between the two."
+
     show BE happy
-    BE "Are you kidding? Two might not be enough, I'll make the trip myself!"
-    "I chuckled as Honoka ran over to the vending machine to grab her delicious snack cakes, making a mental note to myself not to get between her and a box of them if she ever got hungry."
-    jump daymenu
+    BE "Yeah! Let's do it! Sounds fun."
+    FMG "Okay. Let's meet up at the gym with the free period we got before lunch."
+    BE "Sounds good. We'll meet up then."
+    show FMG happy
+    FMG "Awesome!"
+    hide FMG with fade
+    MC "When was the last time you set foot in a gym?"
+    show BE angry
+    BE "What do you mean? I'm always staying active."
+    MC "Maybe you should have joined the dodgeball club the way you avoided answering that question."
+    show BE happy
+    BE "Pfft. If they actually had a dodgeball club here {i}you'd{/i} be its president. Seeing as how you were so good at catching them in gym class— with your face!"
+    MC "My mom always said I was a headstrong child."
+    BE "Bwhahaha! {w}Or maybe it was just a bad haircut was why you couldn't see them coming at you."
+    MC "It's a mystery for sure..."
+    pause .5
+    show BE surprised-2
+    MC "But, seeing as how the last time you set foot in a gym was half past never, what makes you want to go there with Akira?"
+    show BE angry
+    BE "Hey, I've been to a gym before."
+    MC "Let me guess, you were bored to tears and vowed never to return?"
+    BE "This is my story here, Kei-chan. Stop spoiling the ending."
+    show BE neutral
+    BE "But yes you are right. {w}However, I think doing it with a friend is going to give me the extra motivation I need to stick with it and give it my all."
+    MC "I see."
+    MC "Well, let me know how it goes."
+    scene black with fade
+    $setBEOutfit(OutfitEnum.ATHLETIC)
+    pause 1
+    scene Cafeteria with fade
+    play music MomentTime
+    "I hadn't thought too much of our conversation after the fact." 
+    "It was now lunch time and I was about to dig into my perfectly grilled saba no shioyaki when I noticed a slightly disheveled Honoka shambling over to my table."
+    show BE doubt behind SweatBEOverlay 
+    with dissolve
+    MC "Yo. What's up? You're not looking so good, Honoka. You alright?"
+    BE "I feel like I got hit by a truck... that decided to back up after the fact."
+    MC "Sounds like Mizutani-san put you through your paces."
+    show BE flustered
+    BE "Like you wouldn't believe."
+    show BE confused
+    BE "First we did a 2k run on the treadmill, which she jacked up my speed five notches above what I selected for myself."
+    MC "No pain, no gain- right?"
+    BE "That's what I thought at first. At least I survived that."
+    show BE neutral
+    BE "Since soccer is all about the legs she decided we better work on lower body lifts."
+    BE "I was doing okay with the leg press, that was fun."
+    BE "But after six sets of that I was feeling kind of tired..."
+    MC "Already?"
+    show BE embarrassed
+    BE "Shut up!"
+    show BE neutral
+    BE "Like I said, I was doing fine, but then came another six sets of leg extensions... then hamstring curls... then hack squats... then calf raises... and then a \"burn out\" set of smith machine squats."
+    MC "Yikes. Sounds like you got put through the ringer."
+    show BE surprised-2
+    BE "You're telling me!"
+    show BE confused
+    MC "Maybe you should have told her the last time you set foot in the gym was five years ago in a dream?"
+    BE "Believe me, by the second set of leg extensions I tried, but that woman is possessed once she walks into a gym."
+    MC "So is barely being able to walk part of your plan to improve at soccer practice later today?"
+    show BE shrug
+    BE "I'm sure I'll be fine after getting to rest at my desk with the rest of classes today before then."
+    MC "Yeah... cause that's how these things work."
+    show BE smug
+    BE "Exactly my thoughts. You'll see."
+    scene black with fade
+    $setBEOutfit(OutfitEnum.DEFAULT)
+    pause 1
+    scene Classroom with fade
+    "I did not, in fact, get to see, because I was busy studying for Tashi-sensei's quiz that afternoon and I didn't even see her the next day in homeroom... or the rest of the day in class for that matter."
+    show HR neutral with dissolve
+    if getHighestAffection() == "BE":
+        HR "Hotsure-san, you seem to be pretty close with Inoue-san. Would you mind if I entrusted you to pass on today's reading assignment to her?"
+        MC "Not a problem. I'm the man for the job. {w}Is everything alright? I didn't know she was sick."
+    else:
+        HR "Hotsure-san, seems like you and Inoue-san are friendly. Can I ask you to pass on today's reading assignment to her?"
+        MC "Sure, no problem. {w}Is everything alright? I didn't know she was sick."
+    HR "I received a note from the nurse that she was injured and not able to be present today."
+    MCT "Oh shit. She must have taken a bad slide tackle in practice yesterday. Hope she doesn't need knee surgery."
+    MC "Oh that's not good. I should check up on her then. I'll be sure to deliver the message, Tashi-sensei!"
+    HR "Thank you, Hotsure-san."
+    hide HR with dissolve
+    pause .2
+    show GTS surprised with dissolve
+    GTS "Oh dear, I do hope Inoue-san is okay."
+    MC "Well, when it comes to competition, she certainly can get carried away. Hopefully it's nothing serious." 
+    show GTS pondering
+    GTS "I'll check up on her after class. Do you think she'd mind?"
+    MC "I'm sure she wouldn't. If anything, I'd bet she'll be pretty tired of being cooped up in her room all day by herself."
+    show GTS happy
+    GTS "Then I'll definitely stop by."
+    MC "Hmm, now that I think about it, I don't even know where her dorm is. Do you?"
+    show GTS neutral
+    GTS "I do recall stopping by her dorm to talk to her before. Let me write the room number for you."
+    MC "Thanks, Yamazaki-san. I wouldn't have gotten too far without this."
+    "Naomi smiled and nodded before departing."
+    scene black with fade
+    pause 1
+    $setBEOutfit(OutfitEnum.DEFAULT)
+    scene Dorm Hallway with fade
+    play music Peaceful
+    MCT "Let's see... this number matches up with the note Naomi wrote for me, so this must be it. Even if not, I suppose I could always text her if I'm wrong."
+    play sound Knock
+    BE "Coming... Give me a minute."
+    "At first I didn't hear anything, then I heard something rattling before hearing some clunky sounding footfalls."
+    show BE sad with dissolve
+    "Only to see Honoka answer the door in crutches."
+    BE "Hi, Kei-chan."
+    MC "What happened to you? Did you tear your ACL at practice last night?"
+    show BE surprised-2
+    BE "What? {w}No."
+    show BE sad
+    BE "It's from going to the gym with Akira. I'm so sore I can barely move my legs."
+    MC "You've got to be kidding me! {w}It can't be that bad."
+    BE "Trust me it is."
+    MC "I knew it must have been quite a stretch since the last time you set foot in a real gym, but I'd have thought some of that soccer conditioning would have translated."
+    show BE doubt
+    BE "Me too, Kei-chan... me too."
+    MC "Well, you can't say I didn't try to warn you."
+    show BE confused
+    BE "What do you mean!? You didn't warn me about anything!"
+    MC "Hmmm, pretty sure I did."
+    BE "Nuh uh!"
+    MC "Well, would you have listened to me if I had?"
+    BE "..."
+    MC "?"
+    show BE embarrassed-2
+    BE "Of course! You really should have warned me! {w}In a way, this is all your fault."
+    show BE smug
+    MC "Yeah, okay. That answers that question then."
+    pause .5
+    MC "So you really got out of going to class because your legs were sore?"
+    show BE shrug
+    BE "Yeah yeah, yuck it up. I'm telling you it's not funny."
+    MC "Are you sure? Cause it looks pretty funny."
+    show BE doubt
+    BE "I was wobbling all over the field last night at practice. I thought I could manage but after a while I could barely walk straight."
+    BE "The girls thought there was something wrong with me, so they made me go to the nurse. By the time I got to her office I could barely move, so she gave me these crutches."
+    show BE angry
+    BE "And it's somehow even worse today!"
+    show BE confused
+    MC "Well, that's how muscle soreness works."
+    show BE neutral
+    MC "Tashi-sensei wanted to make sure I got you your homework assignment. I took notes from the other classes too so you'd have those as well." 
+    MC "Oh, and you're going to have to work out a time with him to make up the quiz."
+    show BE happy
+    BE "Thanks, Kei-chan."
+    show BE confused
+    BE "But how did you know where to find my room?"
+    MC "Yamazaki-san gave me a heads up. {w}She was worried about you by the way. You'll probably be getting a visit from her too fairly soon, I'd guess."
+    BE "Oh, that's nice of her. I could use a visit. To be honest, I've been so bored being cooped up in my room all day that I might actually start on my homework now."
+    show BE angry
+    MC "Wow, are you sure it's just your legs that are sore? Maybe you have a fever too. You sound delirious."
+    BE "Hey! I'll have you know I get my homework done."
+    show BE flustered
+    "I just stood there giving her the side eye after that remark."
+    show BE smug
+    BE "I mean... when I feel like it."
+    MC "Like at the last minute?"
+    show BE wink
+    BE "Exactly!"
+    pause 1
+    show BE excited
+    BE "Say... since I've been cooped up all day and I just got a stack of homework assignments... I was thinking..."
+    show BE confused
+    MC "Hm?"
+    BE "Uh, that maybe we could... {w}or you should..."
+    MC "Huh? Whatcha thinking?"
+    show BE doubt
+    BE "Umm... Never mind. {w}I guess I better get going so I can work on my homework."
+    "I wasn't quite sure what Honoka was trying to get at. I was kind of hoping to get to talk with her more, but I understood she did have a lot to catch up from being out of class today."
+    show BE neutral
+    MC "Alright. Well, I'm going to get going then. I hope you feel better, Honoka."
+    show BE embarrassed
+    BE "Me too, Kei-chan. This has been no fun."
+    show BE surprised-2
+    MC "Well, don't go falling all over the place with those things. You look about as steady as a giraffe on stilts."
+    BE "Hey!"
+    MC "Hehehe."
+    show BE smug
+    play sound thud
+    "Honoka gave her fist a firm slam into my shoulder," 
+    show BE surprised-2 
+    extend " almost toppling herself over as she tried to grapple with her crutches."
+    show BE embarrassed
+    BE "Okay, maybe you have a point. But you're going to have to carry me across campus if I drop these things."
+    MC "Haha. Okay, fair enough. I'll let you get to studying"
+    scene black with fade
+    pause 1
+    scene Classroom with fade
+    "Honoka must have been feeling better because I saw her in class the next day without having to use the crutches."
+    show BE neutral with dissolve
+    MC "Hey, you're back. Feeling alright?"
+    BE "Still a little sore, but like {i}normal{/i} sore. Not \"I think I'm dying\" sore like I was yesterday."
+    BE "I think I'll be good to go to club practice."
+    show FMG upbeat with dissolve
+    FMG "Yo, Inoue-san. I heard you were out sick yesterday. Hopefully you're recovered. I bet you're ready to get back to training today!"
+    show BE flustered
+    "Honka turned her eyes towards me with an expression that silently said \"Just kill me instead.\"."
+    BE "Ummm, yeah... As much as I'd like to jump back into it. I'm not sure I'm recovered enough for another heavy gym session."
+    FMG "Gotcha, how about-"
+    show BE neutral
+    BE "Or a light one." 
+    show BE guilty
+    extend " {i}Buuuut{/i}... I was thinking, maybe you could get in a workout with me and the rest of the girls at soccer club?"
+    show FMG neutral
+    FMG "Oh? Like a group fitness class?"
+    BE "Well, less so a fitness class, and more like joining us for practice. How about it? I think you'd be great. You're a natural athlete after all."
+    FMG "Hmm, I haven't really done much outside of gym class back at my old school." 
+    show FMG upbeat
+    " But I'd be willing to give it a shot."
+    show FMG neutral
+    show BE neutral
+    MC "Doesn't she need to be a club member to practice with you guys?"
+    show BE shrug
+    BE "Ehhh, minor detail. {w}The captain's not going to be there tonight. She has some meeting with the other club presidents. Not sure what that's all about. Probably something with the student council or some boring stuff like that." 
+    show BE happy
+    BE "No one else is going to care if she tags along. So let's just have fun with it!"
+    "I took a look at Akira, judging by her physique she looked like she could easily plow through most of the absolute waifs that composed most of the soccer team."
+    MCT "Oh yeah, it'll be fun alright."
+    scene black with fade
+    pause .5
+    scene Track with fade
+    $setBEOutfit(OutfitEnum.ATHLETIC)
+    $setFMGOutfit(OutfitEnum.ATHLETIC)
+    play music FMG
+    "I got there a little later than I had planned. Looks like they were wrapping up the warm up part of the practice where they do their normal mobility work and ball handling drills."
+    "What I saw instead was something a bit out of the ordinary. It looked like they were dividing up into teams of 5 vs 5."
+    MCT "Oh, this must be a scrimmage match of some sort." 
+    "Honoka had mentioned that the soccer team did sets of different training exercises each practice which were focused on a very specific aspect of the game." 
+    MCT "Looks like they're prepping for something, but I don't know what. Honoka hadn't said anything about it before." 
+    "Soccer Girl 1" "Alright girls, the focus of this practice is supposed to be ball handling skills. We want to focus on steals and passes to keep the ball away from the opposing team's high scorers."
+    "Soccer Girl 2" "Good thing we got the new girl to fill in with Sakuma-san out. Think you can keep up?"
+    show FMG upbeat with dissolve
+    MCT "That was about the worst thing she could have said to Akira."
+    FMG "Trust me. I'll manage." 
+    show BE neutral with dissolve
+    show FMG neutral
+    "Honoka and Akira were on opposite teams. Honoka was definitely one of the better players, even if she admittedly wasn't an allstar, but that told me they all thought Akira was going to bolster up the B team with her presence."
+    play sound Whistle
+    play music motivation
+    "Akira's team got the initial kickoff, one of her teammates (don't ask me to remember all the club members names) took the initial ball and passed to Akira-" 
+    show BE surprised-2
+    "who took that opportunity to punt the thing damn near to the goal line where the opposing goalie took only a few steps to scoop it up."
+    show BE neutral
+    "This naturally sent the entire squad, save the two opposing defenders, rushing all the way down field where the goal passed it to Honoka."
+    show FMG upbeat
+    "Akira was like a shark that smelled blood, rushing right towards her."
+    show FMG surprised
+    "Only for Honoka to pass, catching Akira off guard."
+    "Honoka's teammate used the momentum gained to move the ball upfield."
+    show FMG upbeat
+    "Only to find Akira hot on her tail."
+    "Knowing she wasn't going to maintain her distance between her and Akira, she passed it back to Honoka."
+    show BE happy
+    show FMG neutral
+    "Who used the pass to sink one right past the goalie."
+    MC "GOOAAAL!"
+    BE "YES!"
+    BE "You're fast, Mizutani-san, but you'll have to do better than that!"
+    show upbeat
+    show FMG happy
+    FMG "Heh. Savor the moment. I'm just getting warmed up."
+    "Soccer Girl 1" "How am I supposed to defend against her? Who can keep up with that kind of speed?"
+    "Soccer Girl 2" "Let's just hope she's not as good a shot as Akibara-san."
+    show FMG neutral
+    "The next kickoff had the ball passed right to Akira. Apparently her teammates were eager to exploit her strengths."
+    show BE surprised-2
+    "She quickly broke away in an unstoppable drive up the field, leaving the competition trailing hopelessly behind her."
+    show BE neutral
+    "Granted her ball handling skills weren't as dialed in as the rest of the girls, the ball was getting a bit too far from her at times, but she could certainly fly down the field, and that was enough to give her an opening for a shot."
+    show BE surprised
+    "{i}*WHOOSH!*{/i}"
+    "Akira lobbed a {i}heater{/i} of a shot down field."
+    "{i}PING!{/i}"
+    "Only for it to bounce off the goal box."
+    show BE neutral
+    "But still leaving the goalie a few shades whiter with the realization that just as easily could have been her face taking that shot instead of the goal frame if she'd actually been in position."
+    show BE angry
+    FMG "Dang!"
+    show FMG surprised
+    show BE smug
+    "This bounce off lobbed the ball back behind Akira, giving Honoka the steal, who ran it up field."
+    show FMG upbeat
+    "Only for Akira to hunt her down like a heat seeking missile."
+    show FMG surprised
+    "But by the time Akira caught up, she was able to pass it on to the team's star striker, Eri Akibara, who was able to thread the needle right through the corner gap left open by the opposing goalie."
+    MC "GOOAAAL!"
+    show FMG angry-2
+    FMG "Shut up!"
+    MC "Fair enough."
+    show FMG neutral
+    "That was more or less the tale of the rest of the game. Akira was terrorizing the opposing team with her unstoppable speed and unrivaled physical presence."
+    "She scored a goal almost single handedly, in a large part due to the goalie hitting the deck rather than risk life and limb trying to block her strike."
+    "The only saving grace Honoka's team had was the ability for a handful of the team members to keep calm and focus on their passing game to outmaneuver Akira's hyper-aggressive man-to-man coverage." 
+    "Which was pretty funny considering Akira throwing the whole practice plan right out the window by running down anyone with the ball, was exactly what forced the rest of the girls to dial in their ball handling skills."
+    stop music
+    play sound Whistle
+    "Final score 2-1, Honoka's team won."
+    show BE happy
+    play music Peaceful
+    BE "Man, Mizutani-san, you really put us through our paces. If the game had gone on any longer, I think you'd had run away with the whole thing."
+    show FMG happy
+    FMG "Yeah, it was fun. I felt like I got some good cardio in. Even better than running the track. "
+    "Soccer Girl 1" "Huff, hooo... {w}I don't think I've ever run so much in a game before."
+    BE "You're a natural, Mizutani-san. You just need to work a bit more on your footwork and ball handling and you'd be the whole package."
+    "Soccer Girl 2" "{size=-6}Please no, if you teach her how to slide tackle I'm just going to quit.{/size}"  
+    BE "So what do you think? Would you be up for joining the team? You'd definitely be an asset to the squad. We got a big match coming up soon. We could use your defensive pressure."
+    show FMG sad
+    show BE doubt
+    FMG "Eh, don't get me wrong, it was fun. But I'm not sure I'd want to make this my training focus. I like the cardio challenge it provides, but I'm much more at home in the gym, lifting heavy things."
+    show FMG happy
+    show BE neutral
+    FMG "In fact, I'm pretty eager to head out and knock out some sets I missed out on by dropping in here today."
+    show BE shrug
+    BE "Dang. Well, don't let me stand in your way. Gotta do what you love, right?"
+    show FMG neutral
+    show BE neutral
+    FMG "For sure, but that's not to say I didn't enjoy myself. Thanks for inviting me, Inoue-san. I hadn't played soccer in a hot minute. Felt good to shake off the rust and give it another go."
+    show BE happy
+    BE "No problem. Thanks for coming out. It made it all the more fun."
+    FMG "I'll catch you later. Join me for another gym session soon, okay?"
+    BE "Sure. I owe ya. {w}Later, Mizutani-san."
+    show BE angry
+    MC "Don't tell me you just agreed to another workout with Mizutani-san?"
+    BE "I know, but next time I'll be more aware of my limitations."
+    show BE embarrassed
+    BE "...Or at least come up with a good excuse to bail ahead of time."
+    MC "That sounds more like you."
+    show BE neutral
+    MC "Well, kind of a bummer she didn't want to stick around, but can't say I was surprised."
+    show BE sad
+    BE "Yeah, part of me was hoping she'd enjoy it and want to stick with it. Plus I thought she'd be an asset to the team if she did, which I was right about."
+    MC "I'll say."
+    show BE doubt
+    BE "It wasn't just that though. I thought it might be a good way to get to hang out with her more outside of class, she seems cool."
+    show BE wink
+    BE "But she's got her own thing going on. Doing what she likes. That's what I want. Nice and breezy. Doing what I love."
+    MC "Is that what you're doing?"
+    show BE shrug
+    BE "Yeah... I mean, I think so."
+    show BE unamused
+    MC "Well, if you want to hang out with her, I'm sure you can find her at the gym."
+    show BE flustered
+    BE "For my sake, I hope I run into her at the arcade rather than the gym."
+    jump daymenu 
+
 
 label BE008:
     $setTimeFlag("size2exp")
@@ -1459,9 +1783,12 @@ label BE008:
     "Instead, I found Honoka standing there with a wide grin on her face, one hand on her hip as she gave a peace sign with her other."
     MC "Hey, what's up?"
     show BE happy
-    BE "Oh hi Kei-chan! {w}Fancy finding you hanging out here!"
-    show BE angry
-    MC "Well, yeah. I live here, as of a few weeks ago. {w}Is this news to you?"
+    BE "Well, well, well, look who found Kei-chan's secret hidey-hole!"
+    MC "Huh? Honoka?"
+    BE "You found mine, so it's only fair I figure out your dorm, eh?"
+    MC "... How did you find my dorm?"
+    show BE guilty
+    BE "I have my sources."
     show BE wink
     BE "This is the part where you invite me in, Kei-chan."
     MC "Oh, is that so?"
@@ -3003,7 +3330,12 @@ label BE013:
         MCT "And since Tomo's probably recovering from basic human interaction..."
     "I picked up my phone and began to text Honoka."
     MCT "... Mm..."
-    "But thought the better of it before I finished the text."
+    if getFlag("BE010_grope"):
+        MCT "C'mon man, she let you cop a feel, why is texting getting me so nervous..."
+        MCT "It's easy: 'Do you want to go to the arcade?' that's it."
+        MC "... Man..."
+    else:
+        "But thought the better of it before I finished the text."
     MCT "I should probably check for her in person."
     scene Campus Center with fade
     "It was sometimes a bit annoying to track down Honoka when I wanted to find her. She was never really the type to have a regular hangout spot."
