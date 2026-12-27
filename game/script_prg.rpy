@@ -48289,7 +48289,7 @@ label PRG068:
     show BE neutral with dissolve
     show PRG worried with dissolve
     BE "Yeah... should have studied more yesterday."
-    play music dorm life fadein 2.0
+    play music DormLife fadein 2.0
     MC "Didn't know some of the questions?"
     BE "Didn't know like half of them. I think I did at least okay though."
     show PRG neutral
@@ -48418,7 +48418,7 @@ label PRG068:
     PRG "B-But, it was fun, because we both were being so impulsive and just... g-going with it."
     PRG "Teasing each other. Throwing snow at each other. Pushing each other into snowbanks..."
     PRG "Then he... holds me and kisses me. And, takes me inside to warm up..."
-    PRG And... w-well now, I picture... doing that with you, of course."
+    PRG "And... w-well now, I picture... doing that with you, of course."
     MC "That's so cute."
     show PRG unique-happy
     PRG "I-It's embarrassing."
@@ -48677,7 +48677,7 @@ label PRG068:
     "I came back over, handing one to Aida and setting the other on the table."
     MC "Eat up."
     "Aida turned to me, about to say something, then looked down as her stomach rumbled once more."
-    play music PRG 1 fadein 2.0
+    play music PRG fadein 2.0
     "She put her free hand on it, looking down with a worried look on her face."
     "She brought the apple to her mouth and bit into it hard, shutting her eyes and tearing a piece of apple off, chewing it quickly."
     "A few flecks of juice dribbled down her chin as she chewed, then bit in again, pulling another big piece off."

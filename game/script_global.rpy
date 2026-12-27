@@ -1329,6 +1329,7 @@ define audio.Stomach = "Audio/SFX/sfx_tbi.ogg"
 define audio.MaleStepAway = "Audio/SFX/Misc/sfx_footsteps_maleaway.ogg"
 define audio.LightRainAmbience = "Audio/SFX/Ambience/sfx_rainambience_light.ogg" #include "fadein 1.0 loop" for looping
 define audio.MidRainAmbience = "Audio/SFX/Ambience/sfx_rainambience_mid.ogg" #include "fadein 1.0 loop" for looping
+define audio.PageTurn = "Audio/SFX/ClassroomPaperwork/sfx_book_pageturn.ogg"
 define audio.Thud = "Audio/SFX/sfx_thud.wav"
 define audio.Thunder = "Audio/SFX/sfx_thunder.wav"
 define audio.Victory = "Audio/SFX/sfx_victory.ogg"
@@ -1783,7 +1784,7 @@ init 2 python:
     eventlibrary['GTS060'] = {"name": "Caroline", "girls": ["GTS"], "display": "Naomi's Route", "type": EventTypeEnum.CORE,           "location": "roof",  "priority": PrioEnum.NONE, "sp": 10,  "next": "GTS061", "preobsflags": [], "obsflags": [],       "conditions": []}
     eventlibrary['GTS061'] = {"name": "One, Two...", "girls": ["GTS"], "display": "Naomi's Route", "type": EventTypeEnum.CORE,           "location": "chukanpoint",  "priority": PrioEnum.NONE, "sp": 10,  "next": "GTS062", "preobsflags": [], "obsflags": [],       "conditions": []}
     eventlibrary['GTS062'] = {"name": "Peerless", "girls": ["GTS"], "display": "Naomi's Route", "type": EventTypeEnum.CORE,           "location": "field",  "priority": PrioEnum.NONE, "sp": 10,  "next": "GTS063", "preobsflags": [], "obsflags": [],       "conditions": []}
-    eventlibrary['GTS063'] = {"name": "Fall of the House of Usher", "girls": ["GTS"], "display": "Naomi's Route", "type": EventTypeEnum.CORE,           "location": "field",  "priority": PrioEnum.NONE, "sp": 10,  "next": "GTS063", "preobsflags": [], "obsflags": [],       "conditions": []}
+    eventlibrary['GTS063'] = {"name": "Fall of the House of Usher", "girls": ["GTS"], "display": "Naomi's Route", "type": EventTypeEnum.CORE,           "location": "giantdorminterior",  "priority": PrioEnum.NONE, "sp": 10,  "next": "GTS064", "preobsflags": [], "obsflags": [],       "conditions": []}
     eventlibrary['GTS064'] = {"name": "Naomi end", "girls": ["GTS"], "display": "Naomi's Route", "type": EventTypeEnum.CORE,               "location": "auditorium",          "priority": PrioEnum.NONE,                   "next": "", "preobsflags": [], "obsflags": [],             "conditions": []}
 
     #Optional

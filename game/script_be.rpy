@@ -1341,7 +1341,7 @@ label BE007:
     BE "That's a really long way of saying you're just lazy, Kei-chan."
     MC "I prefer the term, \"sleep enjoyer\" thank you very much."
     show AE neutral with dissolve
-    surprised-2
+    show BE surprised-2
     AE "Inoue-san, both you and Hotsure-san have similar records of tardiness."
     show BE embarrassed
     BE "Shhh... Kei-chan doesn't know that."

@@ -17902,6 +17902,363 @@ label GTS062:
     jump daymenu
 
 label GTS063:
+    $setProgress("GTS", "GTS064")
+    $setFlag("XX63")
+    scene Giant Dorm Interior with fade
+    play music Peaceful
+    $setPRGOutfit(OutfitEnum.CASUAL)
+    $setBEOutfit(OutfitEnum.CASUAL)
+    GTS "How is it, my love?"
+    if getVar("GTS_selfhood") > 6:
+        $setGTSOutfit(OutfitEnum.NUDE)
+        $setMCOutfit(OutfitEnum.NUDE)
+        show GTS wink at Position(ycenter=0.55) with dissolve
+        "I was buried in the blackness between and under Naomi's breasts as she pressed them together, marinating in the aromas of her good pleasure, suffused with such an animal comfort as animates men like me."
+        "My muscles curled on themselves to the low, slow, swallowing drumbeat of her heart. For a second, the most reply I could muster was a grateful, throaty warble."
+        MC "God, I could fall asleep here. Thank you, Blossom."
+        show GTS happy
+        "Her sternum trembled, and me with it."
+        GTS "Such was once the law of the land, you know."
+        "Her breasts parted and one finger descended to stroke my side, as gently as she could."
+        GTS "One offers service, and the other benevolence."
+        show GTS aroused
+        GTS "But I do confess to having a certain ulterior motive..."
+        MC "Do we now? What's that?"
+        show GTS happy
+        GTS "It does please me ever so much to see you plead a trifling little reward after you've served me with such earnestness..."
+        GTS "Nearly as much as seeing your eyes light up when I grant you it."
+        MC "Well, you can count on me to deliver."
+        show GTS neutral
+        GTS "Mmm, I know."
+        "A moment of silence, and I locked eyes with, uh, mostly her nostrils. Her warm amber eyes were hooded, sleepy, I saw. She nibbled her lips languidly."
+        show GTS pondering at Position(ycenter=0.35)
+        "I really couldn't tell how much time passed before a quizzical look passed over her face, and she glanced up at the clock."
+        show GTS surprised at Position(ycenter=0.55) with vpunch
+        GTS "Oh good gracious, it's four fifty-five!"
+        MC "Oh, shit..."
+        hide GTS
+        show GTS_S surprised
+        "Pressing me to her chest, she rose, staggered a little, caught my discarded clothes on her toe and launched them into the bathroom."
+        GTS_S "I'll run the faucet, please scrub yourself vigorously."
+        MC "Hey, don't have to tell {i}me{/i} to scrub vigorously. You know better than anyone."
+        GTS_S "Yes, let's reserve some of that famous wit for our company."
+        "Naomi's posture was extra stiff as she scrubbed a wetted washcloth with gusto amidst her chest and around her crotch; no afterglow would knock her from her pedestal of 'Perfect Hostess'. I couldn't but respect it."
+        "I glanced at the clock; she was re-dressing at six fifty-seven."
+        GTS_S "I'm going to prepare to greet them. I'll shut the door. If you need anything at all, please knock loudly."
+        hide GTS_S with dissolve
+        MC "You got it, boss."
+        "I didn't hear her close the door as I polished my abs, and then my legs, until I could no longer smell anything on me."
+        "After one final brush of my fingers down my shins, I vaulted the lip of the shower and promptly burrowed into the towel Naomi left for me."
+        "I granted myself a bit of hamsteresque luxuriating in the fluffy expanse before I felt my hair start to wrap around me, and I got up to dress myself."
+        "My pants, jacket, socks, and underwear were all in a haphazard line leading up to the toilet."
+        MC "Uh... hm."
+        "I peered over the edge; a gossamer white lotus sat with the tips of its petals dipping slowly into the glass-like water."
+        MC "Huh."
+        "Hoisting the toilet brush under my armpit, I managed at length to fish my shirt out; like a gasping carp it lay at my feet."
+        "{size=-6}{i}K-chnk{/i}{/size}"
+        GTS "Good evening, my friends!"
+        BE "Eyyy!!"
+        PRG "Hello."
+        "Caught between the conventions of presentability and the conventions of prompt address of guests, I threw my jacket over my bare shoulders and worked them sliding the door open."
+        $setMCOutfit(OutfitEnum.CASUAL2)
+        $setGTSOutfit(OutfitEnum.DEFAULT)
+        show GTS_S surprised at Position(xpos=0.70, xanchor=0.5, yalign=1.0) 
+        show PRG surprised at Position(xpos=0.20, xanchor=0.5, yalign=1.0)
+        show BE neutral at Position(xpos=0.40, xanchor=0.5, yalign=1.0)
+        with dissolve
+        "All eyes were on me as I walked in, smile wide as the space between the weathered halves of the zipper. I hoped the latter wasn't too wide, though- it was chilly."
+        GTS_S "Keisuke-kun?..."
+        PRG "Uh..."
+        MC "Good evening, mademoiselles. Pardon my appearance, it seems I have, uh... misplaced my shirt. Had to do some emergency laundry."
+        show GTS_S neutral
+        show BE smug
+        show PRG blush
+        BE "Mmhmmmmm."
+        GTS_S "Well, then, may I offer you some tea before we begin?"
+        BE "Ooh, yeah, could I have some of what you were having?"
+        show PRG embarrassed at Transform(xzoom=-1)
+        MC "..."
+        GTS_S "Certainly. I shall pour evening tea for us."
+        show BE happy
+        BE "Thanks!"
+        show PRG unique-happy at Transform(xzoom=1)
+        PRG "Thank you."
+        GTS_S "Ah, but first, let me help you onto the couch. One moment..."
+        "She fetched the recliner and some writing tables, I helped each of them into the former in turn, and up they went. I tossed their bookbags up after them."
+        hide GTS_S with dissolve
+        "Naomi then brought over a tray of her steaming hagi tea bowls, although the sight struck me closer to balancing some thimbles on a playing card."
+        show BE neutral
+        "We all took a sip as she went to fetch her own 'cup'."
+        PRG "Maybe I shouldn't be drinking matcha at this hour..."
+        MC "Don't worry, you'll sleep just fine. The night is young."
+        BE "Yeah bitches, let's party!"
+        show PRG happy
+        show BE angry
+        "She beatboxed some EDM while attempting to flip open her textbook beside her."
+        show BE wink
+        show PRG neutral
+        BE "Aheh heh... don't suppose you'd help your ole pal out, Kei-chan?"
+        MC "'Course, Honoka. Here, lemme squeeze in..."
+        show BE neutral
+        BE "Thanks!"
+        MC "Oh, hey, would you like some help too, Kodama-san?"
+        PRG "...Yes, please."
+        "The air right next to her was faintly warm, in a way not unlike it was in Naomi's presence, if more gently."
+        show GTS neutral at Position(xpos=0.70, xanchor=0.5, ycenter=0.55) with dissolve
+        show PRG neutral at Position(xpos=0.20, xanchor=0.5, yalign=1.0)
+        show BE neutral at Position(xpos=0.40, xanchor=0.5, yalign=1.0)
+        "I felt a foreign shift underfoot as I carefully adjusted Aida's things; Naomi was sat at the end of her table with her mixing bowl of tea. It was looking less and less, these days."
+        "She was looking over at me as I stood, just a moment, before closing her eyes with a satisfied smile."
+        show GTS happy
+        GTS "Thank you, Keisuke-kun. Quite a difference a little compassion makes."
+        show GTS neutral
+        GTS "Shall we begin, then?"
+    else:
+        scene Giant Dorm Interior
+        show GTS neutral at Position(xpos=0.70, xanchor=0.5, ycenter=0.55)
+        show PRG aroused at Position(xpos=0.20, xanchor=0.5, yalign=1.0)
+        show BE happy at Position(xpos=0.40, xanchor=0.5, yalign=1.0)
+        with fade
+        MC "Mm, that's good. I think I like it a little better than the ginger."
+        BE "Same, it's got a nice floral taste, like drinking a hibiscus. Y'know, in a good way."
+        show BE confused
+        BE "Ohhh, you know what, I bet hibiscus petals would be really good for potpourri."
+        show BE happy
+        show GTS surprised
+        show PRG neutral
+        GTS "Now there's an idea! I wager it would, indeed."
+        MC "I could drop by the flower shop for you tomorrow and maybe we could find out."
+        BE "Ooh! Could you pick up some flowers for me too?"
+        MCT "Oh God, it's shaved ice all over again."
+        MC "I don't think my dear Naomi-chan would much appreciate me buying flowers for other girls."
+        GTS "Never fear, I shall of course finance the venture."
+        show BE neutral
+        GTS "And how do you find the tea, Kodama-san?"
+        show PRG unique-happy
+        PRG "Oh, um..."
+        PRG "Yeah, I... I like it."
+        GTS "I'm glad to hear it."
+        GTS "Pray tell, how does it meet with how you might prepare it?"
+        PRG "Oh, uh... mm... well... "
+        PRG "Rooibos is a... pretty strong flavor, of course. I think I might've portioned out the... mix, more in favor of the hibiscus... if it were me. I... think that would make it a little, um, sweeter."
+        show PRG neutral
+        PRG "Th-that's a personal taste thing, though. It really is very good."
+        show GTS happy
+        GTS "Truly? Thank you dearly, Kodama-san. Of course, all you say to my credit is only due to your instruction."
+        show PRG blush
+        PRG "Oh, well...{w} you're welcome, Yamazaki-san."
+        show GTS neutral
+        GTS "Well, I suppose that is about enough said on the topic. Let us commence to studying, shall we?"
+        show PRG neutral
+        "We rest assented, setting writing boards on our laps... well I did, anyway... and the requisite materials atop them."
+
+    scene black with fade
+    stop music fadeout 3.0
+    "And we did get started on our essays, it's true."
+    "But after so long since we'd all been in a room together, some further settling in was, of course, necessary."
+    scene Giant Dorm Interior
+    show GTS wink at Position(xpos=0.70, xanchor=0.5, ycenter=0.55) 
+    show PRG happy at Position(xpos=0.20, xanchor=0.5, yalign=1.0)
+    show BE embarrassed at Position(xpos=0.40, xanchor=0.5, yalign=1.0)
+    with fade
+    "I didn't have much to add, it's true, as the three girls spilled months of tea."
+    "It was enough for me that Naomi's world wasn't shrinking in {i}every{/i} direction. I smiled and laughed along with tales of one classmate or another's comic missteps, and not insincerely."
+    show GTS unique at Position(xpos=0.70, xanchor=0.5, ycenter=0.55) 
+    show PRG unique at Position(xpos=0.20, xanchor=0.5, yalign=1.0)
+    show BE shrug at Position(xpos=0.40, xanchor=0.5, yalign=1.0)
+    "Some hours later, amidst a quiet lull, Naomi softly set down her pen."
+    GTS "Thank you for taking the time out of your days, everyone. We really must convene again."
+    show BE happy
+    BE "Yeah, this was good!"
+    show PRG neutral
+    PRG "Mhm!"
+    show GTS neutral
+    GTS "Keisuke-kun, I trust you may be depended upon to escort the fair ladies back to the girls' dormitory?"
+    MC "Despite my roguish manner, yes, I may."
+    show GTS happy
+    BE "{size=-6}Waow.{/size}"
+    GTS "Splendid. I just have one thing to send off with you, if you'd care to join me in the bedroom."
+    show BE confused
+    show PRG worried
+    MC "Oh? Uh, yeah, of course."
+    GTS "Thank you."
+    hide GTS
+    show GTS_S neutral at Position(xpos=0.70, xanchor=0.5, yalign=1.0)
+    with dissolve
+    "She stood and crooked her finger for me to follow. I did."
+    hide BE
+    hide PRG
+    show GTS_S neutral at center
+    with dissolve
+    GTS_S "I do hate to impose, but I have a small task which would please me greatly if you might do on my behalf. I am sadly unequal to it."
+    "She stepped up to her desk and pinched what appeared to be a piece of foamcore posterboard between her fingers. Taking great care to keep it level, she gently sunk to her knees."
+    hide GTS_S
+    show GTS neutral at Position(ycenter=0.55)
+    with dissolve
+    MC "A letter?"
+    GTS "From my father. I would like you to read it when you get back to your dormitory. I shall shortly send you my reply by email. If you would, please copy my reply by hand onto a letter and mail it to the address I shall include in the email."
+    GTS "Oh, and please use white cardstock to write upon."
+    MC "...How'd you get it open?"
+    show GTS embarrassed
+    GTS "In truth, I did not. It was Masaji-san who was so good as to do the deed."
+    MC "Oh? Huh. Alright then, cool."
+    MC "..."
+    menu:
+        "Feel free to say no, but...":
+            show GTS pondering at Position(ycenter=0.35)
+            MC "...Would it maybe be more convenient for you to forward your mail to my mailbox?"
+            show GTS neutral at Position(ycenter=0.55)
+            GTS "Thank you for thinking of my convenience, my love." 
+            GTS "However, I do still wish to be the first to lay eyes upon any epistles I might receive. An alternative arrangement should gain {i}me{/i} nothing, and {i}you{/i} only more fuss."
+            MC "...Fair point, yeah."
+        "I didn't know you were so close with her.":
+            show GTS neutral
+            GTS "Masaji-san?{w} It's true, on the surface we make for rather an odd pair."
+            GTS "Nevertheless, anyone should be desirous of a friend who is a little... artless. Such a trait is often attended by honesty."
+            MC "Can't argue with that."
+    MC "Alright, consider it done, Nacchan."
+    show GTS happy
+    GTS "Thank you kindly. I shan't delay you nor our guests any longer, then. I love you."
+    MC "I love you, too."
+    show GTS aroused
+    "She spared a glance out the door before picking me up for a peck on my chest, and well, my shoulders, too. I hoped she could feel the one I planted on her nose."
+    hide GTS with dissolve
+    "She put me back down, and I departed with one last word of farewell."
+    show PRG neutral at Position(xpos=0.30, xanchor=0.5, yalign=1.0)
+    show BE neutral at Position(xpos=0.70, xanchor=0.5, yalign=1.0)
+    with dissolve
+    MC "Thanks for waiting. You ready to head out?"
+    BE "Yep!"
+    PRG "Mhm."
+    MC "Right this way, then."
+    if getVar("GTS_selfhood") > 6:
+        "I zipped my jacket right up to the hairs of my chinny-chin-chin, and we stepped out into the night."
+
+    scene black with fade 
+    $setMCOutfit(OutfitEnum.CASUAL2)
+    $setTime(TimeEnum.NIGHTLIGHTS)
+    pause 1.0
+    scene Chukan Point
+    show PRG neutral at Position(xpos=0.30, xanchor=0.5, yalign=1.0)
+    show BE neutral at Position(xpos=0.70, xanchor=0.5, yalign=1.0)
+    with fade
+    "Honoka showed restraint for a solid fifteen minutes, God bless her."
+    show BE happy
+    BE "Soooo looks like you got a super secret message. Are you doing spy stuff now? Can I try out your grappling hook?"
+    MC "That's classified. Also I know you're just gonna use it to finesse my wallet, minus the finesse."
+    show BE angry
+    show PRG happy
+    BE "Nuh uhhhhh. I'll use it for... for good stuff! Yeah."
+    show BE neutral
+    BE "So who's it for?"
+    show PRG neutral
+    MC "Uhhh, Naomi-chan, actually. It's from her parents."
+    show BE confused
+    BE "'Kay then... are you stealing your girlfriend's mail for reasons, or?..."
+    MC "Hey, I'm not stealing, she literally handed this to me. Like {i}literally{/i} literally. She asked me to read it and write a response for her."
+    show BE sad
+    BE "Aw shit, did they find out you kn-"
+    show BE flustered
+    extend "nyummm-"
+    show PRG unsure
+    show BE wink
+    extend " never mind! Eheh."
+    MC "Haha, well, unclear on what that was just now, but no, she didn't really elaborate on what she wanted."
+    show PRG neutral
+    MC "I'm, uh, guessing she can't really write out a handwritten letter herself anymore, so she needs me to do it for her."
+    show BE neutral
+    show PRG unique
+    PRG "Aw..."
+    BE "Think we all know how {i}that{/i} feels. Poor girl."
+    MC "Yeah."
+    MCT "..."
+    MC "You know, I've seen Naomi exchanging letters with her family a lot, but I've never heard of or... seen what they actually talk about."
+    MC "And come to think of it, it's been a while since the last time I knew they were writing each other."
+    show PRG neutral
+    BE "Really? Hmmm."
+    PRG "Interesting..."
+    MC "Yeah..."
+    stop music fadeout 5.0
+    pause 2.0
+    scene black with fade
+    pause 1.0
+    scene Dorm Interior with fade
+    play music TwilightAmbient fadein 1.5
+    if getVar("GTS_selfhood") > 6:
+        $setMCOutfit(OutfitEnum.UNDERWEAR)
+    else:
+        $setMCOutfit(OutfitEnum.CASUAL2)
+    "Our farewell was a July breeze in the October night, passing only reluctantly."
+    "Honoka demanded I text her about another study session next week. Aida ideated haltingly, with many a qualifier, that maybe just a drop of honey would enhance the tea. 'One step at a time', I'd thought as I nodded."
+    "And then my sole companion was the letter."
+    if getVar("GTS_selfhood") > 6:
+        show RM neutral
+        RM "The hell happened to your shirt?"
+        "Okay, two companions. I wondered how Daichi saw that from under his privacy bedsheet."
+        MC "It's cool, it's drying off at Naomi-chan's dorm."
+        show RM sad
+        RM "Jesus, sorry I asked."
+        MC "{i}Gh-{/i} Nothing like that, it just fell into the toilet by accident."
+        show RM doubt
+        pause 0.5
+        MC "I realize that's not better."
+        RM "No, it's not. But it sounds like you've got the situation under control, so..."
+        "And with that, he vanished again under his sheet."
+    "I hung up my jacket in the closet and returned to my desk to see the creased vellum envelope seated right at the center. My chair's legs grumbled across the carpet and I sat."
+    pause 1.0
+    "Eventually I caught myself puzzling over what might just past the veil that brushed my fingers."
+    "I pulled it open."
+    Letter "{font=gui/Caveat-Bold.ttf}{size=*1.3}Dear Naomi,{w} I have heard nothing from my contacts about you. You did well. {w}Your handling of Hotsure must have been deft as well, and wrangling boys his age is no simple feat. For that, afford yourself some pride.{/size}{/font}"
+    Letter "{font=gui/Caveat-Bold.ttf}{size=*1.3}Per your last letter, Yamaguchi has instructed one of his paralegals to look into possible avenues to re-admit you to the mainland. {w}I understand research is as yet ongoing.{/size}{/font}"
+    Letter "{font=gui/Caveat-Bold.ttf}{size=*1.3}Nevertheless, your mother and I have come to a difficult decision.{w} You will agree that the good of our family is predicated on keeping the opinions of our peers, and especially those of greater advantage than us, free of blemish.{/size}{/font}"
+    Letter "{font=gui/Caveat-Bold.ttf}{size=*1.3}For this reason, it is imperative that you maintain a low profile on that island until further notice.{w} See to it that you have adequate funds to procure housing and all essentials.{w} Write me immediately if you anticipate a shortfall.{/size}{/font}"
+    pause 1.0
+    play sound PageTurn
+    Letter "{font=gui/Caveat-Bold.ttf}{size=*1.3}Be steady as always. Your mother and sister and I will, of course, visit in person as necessary. {w}First and foremost, we shall have to bring in Hotsure's family for a proper omiai before the academic year is out.{/size}{/font}"
+    Letter "{font=gui/Caveat-Bold.ttf}{size=*1.3}I can hardly imagine a more perfect match for you. {w}Lastly, I'm sure I do not need to tell you to continue your networking and community outreach efforts.{/size}{/font}"
+    Letter "{font=gui/Caveat-Bold.ttf}{size=*1.3}This is certainly not the life either of us had imagined for you, but you are unmistakably the woman I raised you to be nevertheless.{/size}{/font}"
+    Letter "{font=gui/Caveat-Bold.ttf}{size=*1.3}Never surrender your Yamazaki courage. Your mother and I are tremendously pleased with you, in spite of it all.{/size}{/font}"
+    Letter "{font=gui/Caveat-Bold.ttf}{size=*1.3}With love, Your Father{/size}{/font}"
+    pause 2.0
+    "My double-shadow cast over the letter was a dull gray-brown in the fluorescent light. On my right were two black pens, one crossed over the other like the legs of a woman in no hurry at all."
+    "Across from me, a little to my left, was an opened can I could still smell a little matcha in. I clutched the yielding beige paper and reread the letter, then reread it again."
+    "When I was... done, I leaned on one arm and began rubbing some loose tresses between my knuckles."
+    MC "Okay... {w}okay."
+    "I sighed."
+    MC "I've got a job to do."
+    "I pulled up the email app on my phone. There were the words right from Naomi's fingers, as promised; I opened it."
+    GTSCell "Dear Father,"
+    GTSCell "Thank you for your approbations, though I must insist that Keisuke acted quite deftly himself. It goes without saying that a person so elemental to our designs must be treated with regard. For good or ill, the truth will out."
+    GTSCell "On the subject of living on the island in the long term, I have of course kept the practice of thrift, and I believe I shall be able to procure a suitable property."
+    GTSCell "However, it seems that this particular market may force me into the regrettable circumstance of making mortgage payments. But thence, dividends from my index fund shall be sufficient to cover day-to-day expenses."
+    if checkSkill("Academics", ">", 9):
+        MC "{size=*.75}...Holy shit.{/size}"
+    play sound PageTurn
+    GTSCell "For all aforesaid reasons, I would like to propose that, before we plan a proper meeting, I first obtain word from Keisuke of his willingness to bind himself to me."
+    GTSCell "A useful partner must comprehend that which he is set upon, after all. And the less discord for all of us, the better."
+    GTSCell "I will of course continue to cultivate the local area. I do hope you shall be pleased to know that I have made further strides in such regard even since my last writing."
+    GTSCell "And as ever, Father, thank you for the words of encouragement. I surely would not be who I am without you."
+    GTSCell "I will write again once I have spoken with Keisuke, which I mean to do posthaste."
+    GTSCell "I hope that accursed toe is not troubling Mother overmuch. Give my warm regards to her and to Kazumi, and should it please you, give Kimiko a nice, thick apple wedge on my behalf."
+    GTSCell "I think on all of you often, and fondly."
+    GTSCell "With love,{w} Naomi."
+    MC "..."
+    MC "It's..."
+    MC "Why... {w}do you stay silent?"
+    "I grabbed a pen, tapped it lightly a few dozen times as I worried my bangs with my free hand."
+    "And then I went to bed. I dreamt a lot, and remembered nothing."
+    stop music fadeout 5.0
+    scene black with fade
+    pause 2.0
+    $setTime(TimeEnum.RAIN)
+    "I awoke the next morning, cut across to the computer lab to grab some printer paper, and resumed sitting exactly where I was the night before, with the fluorescent light and the faint smell of matcha."
+    "Black pen in hand, I wrote out Naomi's reply, and though I couldn't make the curves flow and taper like she could, I wrote it out word for word, just like she said."
+    "I made only one revision."
+    "After Naomi's name, I took the liberty of writing: '(Dictated)'."
+    "I grabbed my jacket, breathed deep, packed all the stationery into my backpack, and headed out the door."
+    jump daymenu
+
+label GTS064:
     $setTime(TimeEnum.NIGHT)
     scene Auditorium with fade
     centered "{size=+3}{outlinecolor=#00ff00}This marks the current end of Naomi's route.{/outlinecolor}{/size}"
