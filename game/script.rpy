@@ -513,7 +513,7 @@ init python:
                     eventchoices.append(event)
                 opteventpool = opteventpool + opt
 
-            #Pull 2 random optional events
+            #Pull 5 random optional events
             #add minor character optional events to pool
             if minorEventsEnabled():
                 event, opt = getEventForGirl("minor")
@@ -522,9 +522,12 @@ init python:
             if len(opteventpool) == 1:
                 eventchoices.append(opteventpool[0])
             if len(opteventpool) >= 2:
-                tmp = renpy.random.sample(opteventpool, 2)
+                tmp = renpy.random.sample(opteventpool, 5)
                 eventchoices.append(tmp[0])
                 eventchoices.append(tmp[1])
+                eventchoices.append(tmp[2])
+                eventchoices.append(tmp[3])
+                eventchoices.append(tmp[4])
             return eventchoices
         else: #AllPriority event(s) exist, use the returned list
             return allPriority
