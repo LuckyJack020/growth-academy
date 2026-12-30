@@ -18028,6 +18028,7 @@ label GTS063:
         show PRG neutral
         GTS "Now there's an idea! I wager it would, indeed."
         MC "I could drop by the flower shop for you tomorrow and maybe we could find out."
+        show GTS neutral
         BE "Ooh! Could you pick up some flowers for me too?"
         MCT "Oh God, it's shaved ice all over again."
         MC "I don't think my dear Naomi-chan would much appreciate me buying flowers for other girls."
@@ -18037,6 +18038,7 @@ label GTS063:
         show PRG unique-happy
         PRG "Oh, um..."
         PRG "Yeah, I... I like it."
+        show GTS happy
         GTS "I'm glad to hear it."
         GTS "Pray tell, how does it meet with how you might prepare it?"
         PRG "Oh, uh... mm... well... "

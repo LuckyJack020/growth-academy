@@ -209,6 +209,7 @@ label BE002:
     UNKNOWN "W-Woah!"
     show dummy with vpunch
     MC "Eh? GAH-!"
+    show BE scared
     "I didn't even have any time to react as, suddenly, I felt the full force of boobage being slammed into me at mach-tiddy."
     "I flew back a foot or so before using my hand to stabilize myself on the wall. I looked up to see who it was... even though I had more or less already known."
     MC "Ach... h-hey, Honoka."
@@ -397,7 +398,7 @@ label BE003_c1_1:
     show BE wink
     BE "Nothing, hehe."
     show BE happy 
-    extend "Thanks for the drink, Kei-chan, but I better get going. Next time I'll owe you a drink, okay?" 
+    extend " Thanks for the drink, Kei-chan, but I better get going. Next time I'll owe you a drink, okay?" 
     BE "I'll make sure to take a sip from it first so we're even..." 
     show BE embarrassed
     BE "Tricking a young girl into getting a secondhand kiss, you playboy."
@@ -784,9 +785,9 @@ label BE005:
     play music MC
     "So. I ended up with ever-growing hair. All things considered, that didn't sound too bad. After all, that Rapunzel character dealt with it just fine, and unlike her, I'll actually have access to scissors and razors."
     "I scratched my chin, glad that at least the rest of me didn't experience it; still, the idea of me looking like an old wizard was kind of cool..."
-    if isEventCleared("MC003"):
+    if not isEventCleared("MC003"):
         MCT "Tomo... I hope she's okay."
-    "All the while, tenuous murmurings filled the halls:"
+    "All the while, tenuous murmurings filled the halls.:"
     UNKNOWN "{i} No way that's possible. {/i}"
     UNKNOWN "{i} How big is GIANT anyways? {/i}"
     UNKNOWN "{i} I'm glad that's not me... {/i}"
@@ -1161,7 +1162,7 @@ label BE006:
     scene Hallway
     show BE happy
     with fade
-    BE "...So anyway, I started blasting! And that's how I got a new high score in Arcade mode in Alley Combatant!"
+    BE "...So anyway, I started blasting! And that's how I got a new high score in Arcade mode in Alley Brawlers!"
     MC "So, you cheesed the boss."
     show BE shrug
     BE "It was all skill."
@@ -1237,6 +1238,7 @@ label BE006:
     show BE shrug
     BE "Eh, I'll manage. I'll just keep it all in mind."
     show Takamura neutral
+    show BE neutral
     Takamura "That's all we ask of you two. Now then, Kanami-san. We're running late for our meeting. We shouldn't keep Myoga-san and the rest waiting! Have a good day, you two."
     hide Takamura
     hide Kanami
@@ -1314,9 +1316,9 @@ label BE007:
     play music Schoolday
     play music Schoolday
     "Another day of class. If someone had told me after that first day where Tashi-sensei pulled out his tongue that I'd start to get used to this place, I would have called them crazy, {w}but here I was starting to settle into things after a couple of weeks."
-    show BE neutral with dissolve
+    show BE neutral at Position(xcenter=0.25, yalign=1.0) with dissolve
     "Maybe getting to connect again with an old childhood friend had helped things feel more normal..."
-    show HR neutral with dissolve
+    show HR neutral at Position(xcenter=0.75, yalign=1.0) with dissolve
     "Or at least a little {i}less{/i} weird."
     HR "A key transition taking place in the Yayoi period was the rise of trade and the emergence of a hierarchical society in Japan."
     "And honestly, I had to give credit where credit was due. Despite having such a long tongue, Tashi-sensei seemed to be pretty good at talking without letting it get in the way."
@@ -1333,15 +1335,15 @@ label BE007:
     BE "Boo!"
     play sound Bell
     hide HR with dissolve
-    show BE happy
+    show BE happy at altMove(0.5, 0.5)
     "With the sound of the bell, changing out the class period, Honoka wasted no time coming over to my desk."
     BE "You were almost late to class today, Kei-chan."
     MC "What can I say? The siren song of my sleeping pillow calls to me."
     show BE wink
     BE "That's a really long way of saying you're just lazy, Kei-chan."
     MC "I prefer the term, \"sleep enjoyer\" thank you very much."
-    show AE neutral with dissolve
-    show BE surprised-2
+    show AE neutral at Position(xcenter=0.75, yalign=1.0) with dissolve
+    show BE surprised-2 at altMove(0.5, 0.25)
     AE "Inoue-san, both you and Hotsure-san have similar records of tardiness."
     show BE embarrassed
     BE "Shhh... Kei-chan doesn't know that."
@@ -1352,7 +1354,7 @@ label BE007:
     MCT "Hehe, figures."
     hide AE with dissolve
     MC "Sounds like I'm not the only one trying to catch a few extra Z's."
-    show BE flustered
+    show BE flustered at altMove(0.5, 0.5)
     BE "You weren't supposed to hear that."
     show BE smug
     MC "Fine, I guess I'll unhear it."
@@ -1388,8 +1390,8 @@ label BE007:
     MC "So if not that, then what do you think it is?"
     show BE confused
     BE "I don't know. Maybe I need to be doing some extra training to get back the pizzazz I remember I had before?"
-    show FMG neutral with dissolve
-    show BE happy
+    show FMG neutral at Position(xcenter=0.75, yalign=1.0) with dissolve
+    show BE happy at altMove(0.5, 0.25)
     FMG "Did someone say \"training\"?"
     MC "Hey, Mizutani-san."
     BE "I guess you're ear's perked up, huh?"
@@ -1419,9 +1421,9 @@ label BE007:
     BE "Sounds good. We'll meet up then."
     show FMG happy
     FMG "Awesome!"
-    hide FMG with fade
+    hide FMG with dissolve
     MC "When was the last time you set foot in a gym?"
-    show BE angry
+    show BE angry at altMove(0.5, 0.5)
     BE "What do you mean? I'm always staying active."
     MC "Maybe you should have joined the dodgeball club the way you avoided answering that question."
     show BE happy
@@ -1447,6 +1449,7 @@ label BE007:
     play music MomentTime
     "I hadn't thought too much of our conversation after the fact." 
     "It was now lunch time and I was about to dig into my perfectly grilled saba no shioyaki when I noticed a slightly disheveled Honoka shambling over to my table."
+    show SweatBEOverlay
     show BE doubt behind SweatBEOverlay 
     with dissolve
     MC "Yo. What's up? You're not looking so good, Honoka. You alright?"
@@ -1594,13 +1597,13 @@ label BE007:
     BE "Hey!"
     MC "Hehehe."
     show BE smug
-    play sound thud
+    play sound Thud
     "Honoka gave her fist a firm slam into my shoulder," 
     show BE surprised-2 
     extend " almost toppling herself over as she tried to grapple with her crutches."
     show BE embarrassed
     BE "Okay, maybe you have a point. But you're going to have to carry me across campus if I drop these things."
-    MC "Haha. Okay, fair enough. I'll let you get to studying"
+    MC "Haha. Okay, fair enough. I'll let you get to studying."
     scene black with fade
     pause 1
     scene Classroom with fade
@@ -1609,7 +1612,8 @@ label BE007:
     MC "Hey, you're back. Feeling alright?"
     BE "Still a little sore, but like {i}normal{/i} sore. Not \"I think I'm dying\" sore like I was yesterday."
     BE "I think I'll be good to go to club practice."
-    show FMG upbeat with dissolve
+    show BE at altMove(0.5, 0.25)
+    show FMG upbeat at Position(xcenter=0.75, yalign=1.0) with dissolve
     FMG "Yo, Inoue-san. I heard you were out sick yesterday. Hopefully you're recovered. I bet you're ready to get back to training today!"
     show BE flustered
     "Honka turned her eyes towards me with an expression that silently said \"Just kill me instead.\"."
@@ -1650,11 +1654,11 @@ label BE007:
     show FMG upbeat with dissolve
     MCT "That was about the worst thing she could have said to Akira."
     FMG "Trust me. I'll manage." 
-    show BE neutral with dissolve
-    show FMG neutral
+    show BE neutral at Position(xcenter=0.25, yalign=1.0) with dissolve
+    show FMG neutral at altMove(0.5, 0.75)
     "Honoka and Akira were on opposite teams. Honoka was definitely one of the better players, even if she admittedly wasn't an allstar, but that told me they all thought Akira was going to bolster up the B team with her presence."
     play sound Whistle
-    play music motivation
+    play music Motivation
     "Akira's team got the initial kickoff, one of her teammates (don't ask me to remember all the club members names) took the initial ball and passed to Akira-" 
     show BE surprised-2
     "who took that opportunity to punt the thing damn near to the goal line where the opposing goalie took only a few steps to scoop it up."
@@ -1674,7 +1678,8 @@ label BE007:
     MC "GOOAAAL!"
     BE "YES!"
     BE "You're fast, Mizutani-san, but you'll have to do better than that!"
-    show upbeat
+    show FMG upbeat
+    pause .5
     show FMG happy
     FMG "Heh. Savor the moment. I'm just getting warmed up."
     "Soccer Girl 1" "How am I supposed to defend against her? Who can keep up with that kind of speed?"
@@ -1771,6 +1776,8 @@ label BE008:
     "What had all the promise of being a nice day was shattered when I felt a cool wind blow right over me and through my bones when I stepped outside onto my balcony."
     "Summer was still a long ways off it would have seemed."
     MCT "Yeah, screw that. I'm staying in today."
+    $setTime(TimeEnum.RAIN)
+    show dummy with dissolve
     "Honestly, it was the perfect excuse to catch up on a backlog of weekly manga I'd lost track of."
     play sound Knock
     "I had barely gotten started when I heard a knock at the door. Daichi was out, so I figured he'd simply forgotten his key..."
@@ -1967,6 +1974,7 @@ label BE009:
     "I supposed that was because it was so early in the school year that there wasn't much interest in the game yet. Most of them were rookies, most likely, but it was clear that some were soccer scholarship material."
     MC "Hmmm. Where is she?"
     "My eyes scanned the field like a hawk as I tried to make out her figure from the crowd. There were some very distinctively shaped girls out there but... there were two very noticeable ones for Honoka that can't be missed."
+    show AthleticSoccerBE1
     show BE neutral at center behind AthleticSoccerBE1
     with dissolve
     MCT "...There she is."
@@ -2022,7 +2030,9 @@ label BE009:
 label BE009_c1:
     $setFlag("BE009_RegularChant")
     MC "Ho-no-ka! Ho-no-ka! Kick-ing, scor-ing, rah rah rah!"
+    show AthleticSoccerBE1
     show BE happy at center behind AthleticSoccerBE1
+    with dissolve
     "Several players looked over to the sideline to see who was cheering, Honoka chief among them. She looked down at the ground, but even from this distance you could see an impish grin on her face."
     Announcer "Ladies and gents we are at the last minutes of the match, and it is ELECTRIFIED! I see someone out in the crowd has a favorite player, and that is a HELL of a commitment, I tell you what!"
     "It wasn't long after I made a fool of myself that Honoka managed to snatch the ball away from the opposition in the last minutes of play."
@@ -2043,6 +2053,8 @@ label BE009_c1:
     "After the timer for the game went off, both teams celebrated for a while, hoots and hollers all around."
     "Honoka jogged off the field, coming up to where I was sitting on the sidelines. Her gym clothes were ringed with sweat, the bottom curves of her breasts forming a crooked sweat-stain smile across her front."
     play music BE
+    show AthleticSoccerBE1
+    show SweatBEOverlay
     show BE happy at center behind AthleticSoccerBE1, SweatBEOverlay
     with dissolve
     BE "Hey Kei-chan! Nice to see you out here!"
@@ -2095,7 +2107,9 @@ label BE009_c1:
 label BE009_c2:
     $setFlag("BE009_BoobChant")
     MC "Dribbling balls, jiggling chest, Ho-no-ka is the best!"
+    show AthleticSoccerBE1
     show BE neutral at center behind AthleticSoccerBE1
+    with dissolve
     "I wasn't a poet by any means, but it was the best I could come up with on short notice." 
     "I couldn't even tell if Honoka was able to hear me, I assumed there was a lot of chatter between the soccer players that would drown out whatever I said."
     Announcer "Ladies and gents we are at the last minutes of the match, and it is ELECTRIFIED! I see someone out in the crowd has a favorite player, and they're cheering with... uh, some very creative enthusiasm, I tell you what!"
@@ -2117,6 +2131,7 @@ label BE009_c2:
     "After the timer for the game went off, both teams celebrated for a while, hoots and hollers all around."
     "Honoka jogged off the field, coming up to where I was sitting on the sidelines. Her gym clothes were ringed with sweat, the bottom curves of her breasts forming a crooked sweat-stain smile across her front."
     show AthleticSoccerBE1
+    show SweatBEOverlay
     show BE happy at center behind AthleticSoccerBE1, SweatBEOverlay
     with dissolve
     play music BE
@@ -2172,6 +2187,9 @@ label BE009_c2:
 
 label BE009_c3:
     $setFlag("BE009_NoChant")
+    show AthleticSoccerBE1
+    show BE neutral at center behind AthleticSoccerBE1
+    with dissolve
     "I didn't want to interrupt the game with a silly chant, especially when the stakes were so low, so I just stayed quiet and watched Honoka play."
     "She really was good. It wasn't long after I arrived that Honoka managed to snatch the ball away from the opposition in the last minutes of play."
     hide BE
@@ -2198,6 +2216,7 @@ label BE009_c3:
     "After the timer for the game went off, both teams celebrated for a while, hoots and hollers all around."
     "Honoka jogged off the field, coming up to where I was sitting on the sidelines. Her gym clothes were ringed with sweat, the bottom curves of her breasts forming a crooked sweat-stain smile across her front."
     show AthleticSoccerBE1
+    show SweatBEOverlay
     show BE neutral at center behind AthleticSoccerBE1, SweatBEOverlay
     with dissolve
     play music BE

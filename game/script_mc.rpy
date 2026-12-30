@@ -3614,7 +3614,7 @@ label MC005_TM:
     Tomoko "What?"
     MC "On top of the dance game."
     Tomoko "What are you-"
-    show Tomoko flustered
+    show Tomoko embarrassed
     Tomoko "... {w}Shut up."
     MC "Oh, come on."
     Tomoko "Shut it."
@@ -3661,7 +3661,7 @@ label MC005_TM:
     scene black with fade
     pause .5
 
-    scene Recreation with fade
+    scene Recreation Room with fade
     "A few goals later, I set my paddle down and rubbed my wrist a bit."
     MC "So, how are things?"
     show Tomoko neutral with dissolve

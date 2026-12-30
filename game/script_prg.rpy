@@ -38280,7 +38280,7 @@ label PRG058:
     "I set my plate down on the desk and looked at her as she handed hers to me."
     PRG "Um... c-could you help me stand up?"
     "I nodded and gave her a hand, following her as she walked into her bathroom."
-    scene Bathroom with fade
+    scene Bathroom PRGWG with fade
     "Of course, curiosity being what it was, my eyes immediately went searching around the room."
     "I saw a large, plastic tube linked onto large, open-ended hookups that looked similar to attachments for garden hoses."
     MC "You... want me to help you clean out the pumps?"
@@ -43587,7 +43587,7 @@ label PRG062:
     scene black with fade
     pause .5
     stop music fadeout 2.0
-    $setMCOutfit(OutfitEnum.CASUAL)
+    $setMCOutfit(OutfitEnum.CASUAL2)
     $setPRGOutfit(OutfitEnum.DEFAULT)
     scene Dorm PRG with fade
     play music Sunset fadein 3.0

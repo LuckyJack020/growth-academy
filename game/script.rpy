@@ -522,12 +522,12 @@ init python:
             if len(opteventpool) == 1:
                 eventchoices.append(opteventpool[0])
             if len(opteventpool) >= 2:
-                tmp = renpy.random.sample(opteventpool, 5)
-                eventchoices.append(tmp[0])
-                eventchoices.append(tmp[1])
-                eventchoices.append(tmp[2])
-                eventchoices.append(tmp[3])
-                eventchoices.append(tmp[4])
+                opt_size = 5
+                if len(opteventpool) < 5:
+                    opt_size = len(opteventpool)
+                tmp = renpy.random.sample(opteventpool, opt_size)
+                for i in range(opt_size):
+                    eventchoices.append(tmp[i])
             return eventchoices
         else: #AllPriority event(s) exist, use the returned list
             return allPriority
