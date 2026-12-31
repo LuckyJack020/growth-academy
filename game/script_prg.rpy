@@ -48174,9 +48174,10 @@ label PRG068:
     MC "Yeah, let's get you something, then."
     "I went beside her and took her hand."
     scene Cafeteria with fade
+    show PRG neutral with dissolve
     "We kept on our way toward the campus, and headed into the main doors."
     "Coming into the cafeteria, Aida went toward one of the vending machines, pausing."
-    show BE happy with dissolve
+    show BE happy at Position(xcenter=0.75, yalign=1.0) with dissolve
     BE "Oh! Morning, guys!"
     PRG "Hi!"
     MC "Sup?"
@@ -48249,7 +48250,7 @@ label PRG068:
     show BE sad
     PRG "A-Are you okay?"
     BE "Y-Yeah. Think so..."
-    play music bittersweet fadein 2.0
+    play music Bittersweet fadein 2.0
     BE "Mmnnh... my coffee..."
     "I bent down and picked up the can, going over and putting it into the recycling, then going to a nearby table and taking some napkins, bending down and blotting up the liquid."
     BE "K-Kei-chan, you don't-"
@@ -48286,8 +48287,8 @@ label PRG068:
     pause .25
     scene Hallway with fade
     "I waited by Aida's desk until she was ready, then left the room with her, as Honoka followed behind us."
-    show BE neutral with dissolve
-    show PRG worried with dissolve
+    show BE neutral at Position(xcenter=0.62, yalign=1.0) with dissolve
+    show PRG worried at Position(xcenter=0.32, yalign=1.0) with dissolve
     BE "Yeah... should have studied more yesterday."
     play music DormLife fadein 2.0
     MC "Didn't know some of the questions?"
@@ -48300,6 +48301,7 @@ label PRG068:
     BE "Yep. But, I'm good otherwise. I'll see you guys soon!"
     hide BE with dissolve
     "Honoka turned and headed down the hallway, a bit more spring in her step than earlier."
+    show PRG at altMove(0.5, 0.5)
     MC "She seems better."
     PRG "It... might just be caffeine, Baby."
     MC "... Yeah, you're very right."
@@ -48354,6 +48356,7 @@ label PRG068:
     show PRG neutral
     "We came to the kitchen and opened the door."
     scene Cooking Classroom with fade
+    show PRG neutral with dissolve
     MC "Guess we're early."
     PRG "Mhm. It'll give me some time to start getting ready."
     MC "Sounds good. Need anything from me?"
@@ -48826,6 +48829,7 @@ label PRG068:
     MC "Bite?"
     show PRG neutral
     "Aida nodded, and brought it to her mouth."
+    pause 1.0
     MC "Mmnhh... mmn..."
     MC "Oh my God..."
     show PRG excited
